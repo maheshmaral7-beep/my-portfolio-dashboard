@@ -1,176 +1,176 @@
 {
-  "generated_at": "2026-12-08T01:03:49.432268+00:00",
+  "generated_at": "2026-12-08T22:54:40.898150+00:00",
   "universe": "Nifty 200",
   "universe_size_scanned": 200,
   "disclaimer": "Rules-based screener, not investment advice or a prediction. Scores are percentile ranks within today's matching stocks, not probabilities.",
   "categories": {
     "momentum_leaders": [
       {
-        "symbol": "DIVISLAB",
-        "name": "Divi's Laboratories Ltd.",
-        "sector": "Healthcare",
-        "score": 100,
-        "confidence": 70,
-        "risk": 29,
-        "why": "Up 39.27% over 3 months, trading above both its 50-day and 200-day averages.",
-        "cmp": 12841.0,
-        "entry": 12841.0,
-        "target": 12841.0,
-        "upside_pct": 0.0,
-        "signal": "Momentum",
-        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=DIVISLAB",
-        "stats": {
-          "ret_1m_pct": 27.93,
-          "ret_3m_pct": 39.27,
-          "dist_from_52w_high_pct": 0.0,
-          "volatility_ann_pct": 27.85
-        }
-      },
-      {
         "symbol": "LAURUSLABS",
         "name": "Laurus Labs Ltd.",
         "sector": "Healthcare",
-        "score": 99,
+        "score": 100,
         "confidence": 70,
-        "risk": 64,
-        "why": "Up 39.12% over 3 months, trading above both its 50-day and 200-day averages.",
-        "cmp": 2592.0,
-        "entry": 2592.0,
-        "target": 2592.0,
+        "risk": 68,
+        "why": "Up 47.35% over 3 months, trading above both its 50-day and 200-day averages.",
+        "cmp": 2752.0,
+        "entry": 2752.0,
+        "target": 2752.0,
         "upside_pct": 0.0,
         "signal": "Momentum",
         "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=LAURUSLABS",
         "stats": {
-          "ret_1m_pct": 11.59,
-          "ret_3m_pct": 39.12,
+          "ret_1m_pct": 17.36,
+          "ret_3m_pct": 47.35,
           "dist_from_52w_high_pct": 0.0,
-          "volatility_ann_pct": 32.8
+          "volatility_ann_pct": 33.25
         }
       },
       {
-        "symbol": "BSE",
-        "name": "BSE Ltd.",
-        "sector": "Financial Services",
-        "score": 97,
+        "symbol": "DIVISLAB",
+        "name": "Divi's Laboratories Ltd.",
+        "sector": "Healthcare",
+        "score": 99,
         "confidence": 70,
-        "risk": 83,
-        "why": "Up 30.09% over 3 months, trading above both its 50-day and 200-day averages.",
-        "cmp": 4121.4,
-        "entry": 4121.4,
-        "target": 4391.73,
-        "upside_pct": 6.56,
+        "risk": 28,
+        "why": "Up 39.19% over 3 months, trading above both its 50-day and 200-day averages.",
+        "cmp": 12875.0,
+        "entry": 12875.0,
+        "target": 12875.0,
+        "upside_pct": 0.0,
         "signal": "Momentum",
-        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=BSE",
+        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=DIVISLAB",
         "stats": {
-          "ret_1m_pct": 14.44,
-          "ret_3m_pct": 30.09,
-          "dist_from_52w_high_pct": -6.16,
-          "volatility_ann_pct": 37.51
+          "ret_1m_pct": 26.97,
+          "ret_3m_pct": 39.19,
+          "dist_from_52w_high_pct": 0.0,
+          "volatility_ann_pct": 27.79
         }
       },
       {
         "symbol": "PNB",
         "name": "Punjab National Bank",
         "sector": "Financial Services",
-        "score": 96,
+        "score": 97,
         "confidence": 70,
-        "risk": 37,
-        "why": "Up 27.44% over 3 months, trading above both its 50-day and 200-day averages.",
-        "cmp": 149.1,
-        "entry": 149.1,
+        "risk": 38,
+        "why": "Up 30.5% over 3 months, trading above both its 50-day and 200-day averages.",
+        "cmp": 151.8,
+        "entry": 151.8,
         "target": 155.33,
-        "upside_pct": 4.18,
+        "upside_pct": 2.33,
         "signal": "Momentum",
         "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=PNB",
         "stats": {
-          "ret_1m_pct": 21.79,
-          "ret_3m_pct": 27.44,
-          "dist_from_52w_high_pct": -4.01,
-          "volatility_ann_pct": 28.64
-        }
-      },
-      {
-        "symbol": "MEESHO",
-        "name": "Meesho Ltd.",
-        "sector": "Consumer Services",
-        "score": 94,
-        "confidence": 70,
-        "risk": 100,
-        "why": "Up 26.98% over 3 months, trading above both its 50-day and 200-day averages.",
-        "cmp": 268.7,
-        "entry": 268.7,
-        "target": 268.7,
-        "upside_pct": 0.0,
-        "signal": "Momentum",
-        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=MEESHO",
-        "stats": {
-          "ret_1m_pct": 19.66,
-          "ret_3m_pct": 26.98,
-          "dist_from_52w_high_pct": 0.0,
-          "volatility_ann_pct": 53.6
-        }
-      },
-      {
-        "symbol": "GROWW",
-        "name": "Billionbrains Garage Ventures Ltd.",
-        "sector": "Financial Services",
-        "score": 93,
-        "confidence": 70,
-        "risk": 93,
-        "why": "Up 26.97% over 3 months, trading above both its 50-day and 200-day averages.",
-        "cmp": 241.09,
-        "entry": 241.09,
-        "target": 241.09,
-        "upside_pct": 0.0,
-        "signal": "Momentum",
-        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=GROWW",
-        "stats": {
-          "ret_1m_pct": 16.34,
-          "ret_3m_pct": 26.97,
-          "dist_from_52w_high_pct": 0.0,
-          "volatility_ann_pct": 41.37
+          "ret_1m_pct": 20.38,
+          "ret_3m_pct": 30.5,
+          "dist_from_52w_high_pct": -2.27,
+          "volatility_ann_pct": 28.63
         }
       },
       {
         "symbol": "MCX",
         "name": "Multi Commodity Exchange of India Ltd.",
         "sector": "Financial Services",
-        "score": 91,
+        "score": 96,
         "confidence": 70,
         "risk": 91,
-        "why": "Up 25.15% over 3 months, trading above both its 50-day and 200-day averages.",
-        "cmp": 4112.3,
-        "entry": 4112.3,
+        "why": "Up 28.45% over 3 months, trading above both its 50-day and 200-day averages.",
+        "cmp": 4072.0,
+        "entry": 4072.0,
         "target": 4112.3,
-        "upside_pct": 0.0,
+        "upside_pct": 0.99,
         "signal": "Momentum",
         "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=MCX",
         "stats": {
-          "ret_1m_pct": 24.05,
-          "ret_3m_pct": 25.15,
+          "ret_1m_pct": 20.97,
+          "ret_3m_pct": 28.45,
+          "dist_from_52w_high_pct": -0.98,
+          "volatility_ann_pct": 40.64
+        }
+      },
+      {
+        "symbol": "MEESHO",
+        "name": "Meesho Ltd.",
+        "sector": "Consumer Services",
+        "score": 95,
+        "confidence": 70,
+        "risk": 100,
+        "why": "Up 28.09% over 3 months, trading above both its 50-day and 200-day averages.",
+        "cmp": 268.65,
+        "entry": 268.65,
+        "target": 268.7,
+        "upside_pct": 0.02,
+        "signal": "Momentum",
+        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=MEESHO",
+        "stats": {
+          "ret_1m_pct": 15.04,
+          "ret_3m_pct": 28.09,
+          "dist_from_52w_high_pct": -0.02,
+          "volatility_ann_pct": 53.49
+        }
+      },
+      {
+        "symbol": "DRREDDY",
+        "name": "Dr. Reddy's Laboratories Ltd.",
+        "sector": "Healthcare",
+        "score": 93,
+        "confidence": 70,
+        "risk": 14,
+        "why": "Up 24.42% over 3 months, trading above both its 50-day and 200-day averages.",
+        "cmp": 1437.0,
+        "entry": 1437.0,
+        "target": 1437.0,
+        "upside_pct": 0.0,
+        "signal": "Momentum",
+        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=DRREDDY",
+        "stats": {
+          "ret_1m_pct": 5.2,
+          "ret_3m_pct": 24.42,
           "dist_from_52w_high_pct": 0.0,
-          "volatility_ann_pct": 40.71
+          "volatility_ann_pct": 25.0
+        }
+      },
+      {
+        "symbol": "GROWW",
+        "name": "Billionbrains Garage Ventures Ltd.",
+        "sector": "Financial Services",
+        "score": 92,
+        "confidence": 70,
+        "risk": 93,
+        "why": "Up 24.23% over 3 months, trading above both its 50-day and 200-day averages.",
+        "cmp": 236.34,
+        "entry": 236.34,
+        "target": 241.09,
+        "upside_pct": 2.01,
+        "signal": "Momentum",
+        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=GROWW",
+        "stats": {
+          "ret_1m_pct": 5.56,
+          "ret_3m_pct": 24.23,
+          "dist_from_52w_high_pct": -1.97,
+          "volatility_ann_pct": 41.34
         }
       },
       {
         "symbol": "KOTAKBANK",
         "name": "Kotak Mahindra Bank Ltd.",
         "sector": "Financial Services",
-        "score": 90,
+        "score": 91,
         "confidence": 70,
-        "risk": 10,
-        "why": "Up 25.14% over 3 months, trading above both its 50-day and 200-day averages.",
-        "cmp": 529.95,
-        "entry": 529.95,
+        "risk": 9,
+        "why": "Up 24.04% over 3 months, trading above both its 50-day and 200-day averages.",
+        "cmp": 522.4,
+        "entry": 522.4,
         "target": 529.95,
-        "upside_pct": 0.0,
+        "upside_pct": 1.45,
         "signal": "Momentum",
         "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=KOTAKBANK",
         "stats": {
-          "ret_1m_pct": 15.36,
-          "ret_3m_pct": 25.14,
-          "dist_from_52w_high_pct": 0.0,
-          "volatility_ann_pct": 22.86
+          "ret_1m_pct": 11.86,
+          "ret_3m_pct": 24.04,
+          "dist_from_52w_high_pct": -1.42,
+          "volatility_ann_pct": 22.87
         }
       },
       {
@@ -180,1077 +180,881 @@
         "score": 89,
         "confidence": 70,
         "risk": 20,
-        "why": "Up 24.48% over 3 months, trading above both its 50-day and 200-day averages.",
-        "cmp": 905.85,
-        "entry": 905.85,
+        "why": "Up 23.89% over 3 months, trading above both its 50-day and 200-day averages.",
+        "cmp": 906.9,
+        "entry": 906.9,
         "target": 921.0,
-        "upside_pct": 1.67,
+        "upside_pct": 1.55,
         "signal": "Momentum",
         "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=INDHOTEL",
         "stats": {
-          "ret_1m_pct": 6.7,
-          "ret_3m_pct": 24.48,
-          "dist_from_52w_high_pct": -1.64,
-          "volatility_ann_pct": 25.95
-        }
-      },
-      {
-        "symbol": "GLENMARK",
-        "name": "Glenmark Pharmaceuticals Ltd.",
-        "sector": "Healthcare",
-        "score": 87,
-        "confidence": 70,
-        "risk": 43,
-        "why": "Up 22.59% over 3 months, trading above both its 50-day and 200-day averages.",
-        "cmp": 3015.6,
-        "entry": 3015.6,
-        "target": 3015.6,
-        "upside_pct": 0.0,
-        "signal": "Momentum",
-        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=GLENMARK",
-        "stats": {
-          "ret_1m_pct": 20.4,
-          "ret_3m_pct": 22.59,
-          "dist_from_52w_high_pct": 0.0,
-          "volatility_ann_pct": 29.31
-        }
-      }
-    ],
-    "breakout_candidates": [
-      {
-        "symbol": "BANKINDIA",
-        "name": "Bank of India",
-        "sector": "Financial Services",
-        "score": 100,
-        "confidence": 60,
-        "risk": 100,
-        "why": "Within 1.75% of its 52-week high, on 1.63x average volume.",
-        "cmp": 168.59,
-        "entry": 168.59,
-        "target": 171.59,
-        "upside_pct": 1.78,
-        "signal": "Breakout",
-        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=BANKINDIA",
-        "stats": {
-          "ret_1m_pct": 25.91,
-          "ret_3m_pct": 17.81,
-          "dist_from_52w_high_pct": -1.75,
-          "volatility_ann_pct": 34.25
-        }
-      },
-      {
-        "symbol": "ICICIBANK",
-        "name": "ICICI Bank Ltd.",
-        "sector": "Financial Services",
-        "score": 50,
-        "confidence": 60,
-        "risk": 50,
-        "why": "Within 1.31% of its 52-week high, on 1.5x average volume.",
-        "cmp": 1663.0,
-        "entry": 1663.0,
-        "target": 1685.1,
-        "upside_pct": 1.33,
-        "signal": "Breakout",
-        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=ICICIBANK",
-        "stats": {
-          "ret_1m_pct": 16.78,
-          "ret_3m_pct": 16.58,
-          "dist_from_52w_high_pct": -1.31,
-          "volatility_ann_pct": 22.68
-        }
-      }
-    ],
-    "turnaround_stories": [
-      {
-        "symbol": "POLICYBZR",
-        "name": "PB Fintech Ltd.",
-        "sector": "Financial Services",
-        "score": 100,
-        "confidence": 55,
-        "risk": 100,
-        "why": "Up 30.05% from its 6-month low, still 38.34% below its 52-week high.",
-        "cmp": 1206.9,
-        "entry": 1206.9,
-        "target": 1957.3,
-        "upside_pct": 62.18,
-        "signal": "Turnaround",
-        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=POLICYBZR",
-        "stats": {
-          "ret_1m_pct": 25.07,
-          "ret_3m_pct": -34.83,
-          "dist_from_52w_high_pct": -38.34,
-          "volatility_ann_pct": 53.36
-        }
-      },
-      {
-        "symbol": "TRENT",
-        "name": "Trent Ltd.",
-        "sector": "Consumer Services",
-        "score": 90,
-        "confidence": 55,
-        "risk": 90,
-        "why": "Up 30.01% from its 6-month low, still 21.69% below its 52-week high.",
-        "cmp": 3354.3,
-        "entry": 3354.3,
-        "target": 4283.27,
-        "upside_pct": 27.69,
-        "signal": "Turnaround",
-        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=TRENT",
-        "stats": {
-          "ret_1m_pct": 9.62,
-          "ret_3m_pct": 17.6,
-          "dist_from_52w_high_pct": -21.69,
-          "volatility_ann_pct": 49.23
-        }
-      },
-      {
-        "symbol": "TCS",
-        "name": "Tata Consultancy Services Ltd.",
-        "sector": "Information Technology",
-        "score": 80,
-        "confidence": 55,
-        "risk": 30,
-        "why": "Up 29.81% from its 6-month low, still 20.12% below its 52-week high.",
-        "cmp": 2546.0,
-        "entry": 2546.0,
-        "target": 3187.34,
-        "upside_pct": 25.19,
-        "signal": "Turnaround",
-        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=TCS",
-        "stats": {
-          "ret_1m_pct": 4.52,
-          "ret_3m_pct": 9.01,
-          "dist_from_52w_high_pct": -20.12,
-          "volatility_ann_pct": 31.38
-        }
-      },
-      {
-        "symbol": "VOLTAS",
-        "name": "Voltas Ltd.",
-        "sector": "Consumer Durables",
-        "score": 70,
-        "confidence": 55,
-        "risk": 50,
-        "why": "Up 26.24% from its 6-month low, still 23.25% below its 52-week high.",
-        "cmp": 1194.5,
-        "entry": 1194.5,
-        "target": 1556.41,
-        "upside_pct": 30.3,
-        "signal": "Turnaround",
-        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=VOLTAS",
-        "stats": {
-          "ret_1m_pct": 12.18,
-          "ret_3m_pct": 3.68,
-          "dist_from_52w_high_pct": -23.25,
-          "volatility_ann_pct": 33.95
-        }
-      },
-      {
-        "symbol": "WIPRO",
-        "name": "Wipro Ltd.",
-        "sector": "Information Technology",
-        "score": 60,
-        "confidence": 55,
-        "risk": 20,
-        "why": "Up 24.68% from its 6-month low, still 25.61% below its 52-week high.",
-        "cmp": 195.49,
-        "entry": 195.49,
-        "target": 262.81,
-        "upside_pct": 34.44,
-        "signal": "Turnaround",
-        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=WIPRO",
-        "stats": {
-          "ret_1m_pct": 0.48,
-          "ret_3m_pct": 10.39,
-          "dist_from_52w_high_pct": -25.61,
-          "volatility_ann_pct": 27.64
-        }
-      },
-      {
-        "symbol": "POWERINDIA",
-        "name": "Hitachi Energy India Ltd.",
-        "sector": "Capital Goods",
-        "score": 50,
-        "confidence": 55,
-        "risk": 80,
-        "why": "Up 22.66% from its 6-month low, still 16.07% below its 52-week high.",
-        "cmp": 32260.0,
-        "entry": 32260.0,
-        "target": 38435.82,
-        "upside_pct": 19.14,
-        "signal": "Turnaround",
-        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=POWERINDIA",
-        "stats": {
-          "ret_1m_pct": 10.86,
-          "ret_3m_pct": 0.19,
-          "dist_from_52w_high_pct": -16.07,
-          "volatility_ann_pct": 44.06
-        }
-      },
-      {
-        "symbol": "GODREJPROP",
-        "name": "Godrej Properties Ltd.",
-        "sector": "Realty",
-        "score": 40,
-        "confidence": 55,
-        "risk": 70,
-        "why": "Up 21.99% from its 6-month low, still 15.32% below its 52-week high.",
-        "cmp": 1825.6,
-        "entry": 1825.6,
-        "target": 2156.0,
-        "upside_pct": 18.1,
-        "signal": "Turnaround",
-        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=GODREJPROP",
-        "stats": {
-          "ret_1m_pct": 4.98,
-          "ret_3m_pct": -7.36,
-          "dist_from_52w_high_pct": -15.32,
-          "volatility_ann_pct": 37.19
-        }
-      },
-      {
-        "symbol": "INFY",
-        "name": "Infosys Ltd.",
-        "sector": "Information Technology",
-        "score": 30,
-        "confidence": 55,
-        "risk": 40,
-        "why": "Up 21.6% from its 6-month low, still 27.56% below its 52-week high.",
-        "cmp": 1171.3,
-        "entry": 1171.3,
-        "target": 1616.97,
-        "upside_pct": 38.05,
-        "signal": "Turnaround",
-        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=INFY",
-        "stats": {
-          "ret_1m_pct": 3.82,
-          "ret_3m_pct": 5.1,
-          "dist_from_52w_high_pct": -27.56,
-          "volatility_ann_pct": 32.47
-        }
-      },
-      {
-        "symbol": "LTM",
-        "name": "LTM Ltd.",
-        "sector": "Information Technology",
-        "score": 20,
-        "confidence": 55,
-        "risk": 60,
-        "why": "Up 21.14% from its 6-month low, still 32.21% below its 52-week high.",
-        "cmp": 4260.8,
-        "entry": 4260.8,
-        "target": 6285.29,
-        "upside_pct": 47.51,
-        "signal": "Turnaround",
-        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=LTM",
-        "stats": {
-          "ret_1m_pct": 1.33,
-          "ret_3m_pct": -6.59,
-          "dist_from_52w_high_pct": -32.21,
-          "volatility_ann_pct": 34.47
-        }
-      },
-      {
-        "symbol": "MARUTI",
-        "name": "Maruti Suzuki India Ltd.",
-        "sector": "Automobile and Auto Components",
-        "score": 10,
-        "confidence": 55,
-        "risk": 10,
-        "why": "Up 21.05% from its 6-month low, still 21.02% below its 52-week high.",
-        "cmp": 13521.0,
-        "entry": 13521.0,
-        "target": 17120.06,
-        "upside_pct": 26.62,
-        "signal": "Turnaround",
-        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=MARUTI",
-        "stats": {
-          "ret_1m_pct": 12.72,
-          "ret_3m_pct": 5.23,
-          "dist_from_52w_high_pct": -21.02,
-          "volatility_ann_pct": 26.52
-        }
-      }
-    ],
-    "emerging_leaders": [
-      {
-        "symbol": "KALYANKJIL",
-        "name": "Kalyan Jewellers India Ltd.",
-        "sector": "Consumer Durables",
-        "score": 100,
-        "confidence": 55,
-        "risk": 95,
-        "why": "Mid-cap (outside Nifty 50), up 28.06% in the past month, top quartile of the universe.",
-        "cmp": 677.5,
-        "entry": 677.5,
-        "target": 710.95,
-        "upside_pct": 4.94,
-        "signal": "Emerging",
-        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=KALYANKJIL",
-        "stats": {
-          "ret_1m_pct": 28.06,
-          "ret_3m_pct": 15.3,
-          "dist_from_52w_high_pct": -4.7,
-          "volatility_ann_pct": 51.76
-        }
-      },
-      {
-        "symbol": "DIVISLAB",
-        "name": "Divi's Laboratories Ltd.",
-        "sector": "Healthcare",
-        "score": 97,
-        "confidence": 55,
-        "risk": 13,
-        "why": "Mid-cap (outside Nifty 50), up 27.93% in the past month, top quartile of the universe.",
-        "cmp": 12841.0,
-        "entry": 12841.0,
-        "target": 12841.0,
-        "upside_pct": 0.0,
-        "signal": "Emerging",
-        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=DIVISLAB",
-        "stats": {
-          "ret_1m_pct": 27.93,
-          "ret_3m_pct": 39.27,
-          "dist_from_52w_high_pct": 0.0,
-          "volatility_ann_pct": 27.85
-        }
-      },
-      {
-        "symbol": "BANKINDIA",
-        "name": "Bank of India",
-        "sector": "Financial Services",
-        "score": 95,
-        "confidence": 55,
-        "risk": 68,
-        "why": "Mid-cap (outside Nifty 50), up 25.91% in the past month, top quartile of the universe.",
-        "cmp": 168.59,
-        "entry": 168.59,
-        "target": 171.59,
-        "upside_pct": 1.78,
-        "signal": "Emerging",
-        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=BANKINDIA",
-        "stats": {
-          "ret_1m_pct": 25.91,
-          "ret_3m_pct": 17.81,
-          "dist_from_52w_high_pct": -1.75,
-          "volatility_ann_pct": 34.25
-        }
-      },
-      {
-        "symbol": "MAHABANK",
-        "name": "Bank of Maharashtra",
-        "sector": "Financial Services",
-        "score": 92,
-        "confidence": 55,
-        "risk": 76,
-        "why": "Mid-cap (outside Nifty 50), up 25.6% in the past month, top quartile of the universe.",
-        "cmp": 99.99,
-        "entry": 99.99,
-        "target": 99.99,
-        "upside_pct": 0.0,
-        "signal": "Emerging",
-        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=MAHABANK",
-        "stats": {
-          "ret_1m_pct": 25.6,
-          "ret_3m_pct": 21.35,
-          "dist_from_52w_high_pct": 0.0,
-          "volatility_ann_pct": 36.65
-        }
-      },
-      {
-        "symbol": "POLICYBZR",
-        "name": "PB Fintech Ltd.",
-        "sector": "Financial Services",
-        "score": 89,
-        "confidence": 55,
-        "risk": 97,
-        "why": "Mid-cap (outside Nifty 50), up 25.07% in the past month, top quartile of the universe.",
-        "cmp": 1206.9,
-        "entry": 1206.9,
-        "target": 1957.3,
-        "upside_pct": 62.18,
-        "signal": "Emerging",
-        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=POLICYBZR",
-        "stats": {
-          "ret_1m_pct": 25.07,
-          "ret_3m_pct": -34.83,
-          "dist_from_52w_high_pct": -38.34,
-          "volatility_ann_pct": 53.36
-        }
-      },
-      {
-        "symbol": "MCX",
-        "name": "Multi Commodity Exchange of India Ltd.",
-        "sector": "Financial Services",
-        "score": 87,
-        "confidence": 55,
-        "risk": 84,
-        "why": "Mid-cap (outside Nifty 50), up 24.05% in the past month, top quartile of the universe.",
-        "cmp": 4112.3,
-        "entry": 4112.3,
-        "target": 4112.3,
-        "upside_pct": 0.0,
-        "signal": "Emerging",
-        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=MCX",
-        "stats": {
-          "ret_1m_pct": 24.05,
-          "ret_3m_pct": 25.15,
-          "dist_from_52w_high_pct": 0.0,
-          "volatility_ann_pct": 40.71
-        }
-      },
-      {
-        "symbol": "MOTILALOFS",
-        "name": "Motilal Oswal Financial Services Ltd.",
-        "sector": "Financial Services",
-        "score": 84,
-        "confidence": 55,
-        "risk": 82,
-        "why": "Mid-cap (outside Nifty 50), up 22.48% in the past month, top quartile of the universe.",
-        "cmp": 1240.7,
-        "entry": 1240.7,
-        "target": 1248.0,
-        "upside_pct": 0.59,
-        "signal": "Emerging",
-        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=MOTILALOFS",
-        "stats": {
-          "ret_1m_pct": 22.48,
-          "ret_3m_pct": 21.92,
-          "dist_from_52w_high_pct": -0.58,
-          "volatility_ann_pct": 40.66
-        }
-      },
-      {
-        "symbol": "PNB",
-        "name": "Punjab National Bank",
-        "sector": "Financial Services",
-        "score": 82,
-        "confidence": 55,
-        "risk": 21,
-        "why": "Mid-cap (outside Nifty 50), up 21.79% in the past month, top quartile of the universe.",
-        "cmp": 149.1,
-        "entry": 149.1,
-        "target": 155.33,
-        "upside_pct": 4.18,
-        "signal": "Emerging",
-        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=PNB",
-        "stats": {
-          "ret_1m_pct": 21.79,
-          "ret_3m_pct": 27.44,
-          "dist_from_52w_high_pct": -4.01,
-          "volatility_ann_pct": 28.64
-        }
-      },
-      {
-        "symbol": "GLENMARK",
-        "name": "Glenmark Pharmaceuticals Ltd.",
-        "sector": "Healthcare",
-        "score": 79,
-        "confidence": 55,
-        "risk": 29,
-        "why": "Mid-cap (outside Nifty 50), up 20.4% in the past month, top quartile of the universe.",
-        "cmp": 3015.6,
-        "entry": 3015.6,
-        "target": 3015.6,
-        "upside_pct": 0.0,
-        "signal": "Emerging",
-        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=GLENMARK",
-        "stats": {
-          "ret_1m_pct": 20.4,
-          "ret_3m_pct": 22.59,
-          "dist_from_52w_high_pct": 0.0,
-          "volatility_ann_pct": 29.31
-        }
-      },
-      {
-        "symbol": "MEESHO",
-        "name": "Meesho Ltd.",
-        "sector": "Consumer Services",
-        "score": 76,
-        "confidence": 55,
-        "risk": 100,
-        "why": "Mid-cap (outside Nifty 50), up 19.66% in the past month, top quartile of the universe.",
-        "cmp": 268.7,
-        "entry": 268.7,
-        "target": 268.7,
-        "upside_pct": 0.0,
-        "signal": "Emerging",
-        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=MEESHO",
-        "stats": {
-          "ret_1m_pct": 19.66,
-          "ret_3m_pct": 26.98,
-          "dist_from_52w_high_pct": 0.0,
-          "volatility_ann_pct": 53.6
-        }
-      }
-    ],
-    "undervalued_quality": [
-      {
-        "symbol": "PNB",
-        "name": "Punjab National Bank",
-        "sector": "Financial Services",
-        "score": 100,
-        "confidence": 50,
-        "risk": 40,
-        "why": "P/E of 7.6 (below the shortlist median) with ROE of 15.1%.",
-        "cmp": 149.1,
-        "entry": 149.1,
-        "target": 155.33,
-        "upside_pct": 4.18,
-        "signal": "Value",
-        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=PNB",
-        "stats": {
-          "ret_1m_pct": 21.79,
-          "ret_3m_pct": 27.44,
-          "dist_from_52w_high_pct": -4.01,
-          "volatility_ann_pct": 28.64
-        }
-      },
-      {
-        "symbol": "MAHABANK",
-        "name": "Bank of Maharashtra",
-        "sector": "Financial Services",
-        "score": 80,
-        "confidence": 50,
-        "risk": 80,
-        "why": "P/E of 9.5 (below the shortlist median) with ROE of 23.3%.",
-        "cmp": 99.99,
-        "entry": 99.99,
-        "target": 99.99,
-        "upside_pct": 0.0,
-        "signal": "Value",
-        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=MAHABANK",
-        "stats": {
-          "ret_1m_pct": 25.6,
-          "ret_3m_pct": 21.35,
-          "dist_from_52w_high_pct": 0.0,
-          "volatility_ann_pct": 36.65
-        }
-      },
-      {
-        "symbol": "IREDA",
-        "name": "Indian Renewable Energy Development Agency Ltd.",
-        "sector": "Financial Services",
-        "score": 60,
-        "confidence": 50,
-        "risk": 60,
-        "why": "P/E of 17.4 (below the shortlist median) with ROE of 14.4%.",
-        "cmp": 124.54,
-        "entry": 124.54,
-        "target": 144.9,
-        "upside_pct": 16.35,
-        "signal": "Value",
-        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=IREDA",
-        "stats": {
-          "ret_1m_pct": 17.49,
-          "ret_3m_pct": 11.39,
-          "dist_from_52w_high_pct": -14.05,
-          "volatility_ann_pct": 33.97
-        }
-      },
-      {
-        "symbol": "ICICIBANK",
-        "name": "ICICI Bank Ltd.",
-        "sector": "Financial Services",
-        "score": 40,
-        "confidence": 50,
-        "risk": 20,
-        "why": "P/E of 20.3 (below the shortlist median) with ROE of 16.5%.",
-        "cmp": 1663.0,
-        "entry": 1663.0,
-        "target": 1685.1,
-        "upside_pct": 1.33,
-        "signal": "Value",
-        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=ICICIBANK",
-        "stats": {
-          "ret_1m_pct": 16.78,
-          "ret_3m_pct": 16.58,
-          "dist_from_52w_high_pct": -1.31,
-          "volatility_ann_pct": 22.68
-        }
-      },
-      {
-        "symbol": "MOTILALOFS",
-        "name": "Motilal Oswal Financial Services Ltd.",
-        "sector": "Financial Services",
-        "score": 20,
-        "confidence": 50,
-        "risk": 100,
-        "why": "P/E of 27.8 (below the shortlist median) with ROE of 18.9%.",
-        "cmp": 1240.7,
-        "entry": 1240.7,
-        "target": 1248.0,
-        "upside_pct": 0.59,
-        "signal": "Value",
-        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=MOTILALOFS",
-        "stats": {
-          "ret_1m_pct": 22.48,
-          "ret_3m_pct": 21.92,
-          "dist_from_52w_high_pct": -0.58,
-          "volatility_ann_pct": 40.66
-        }
-      }
-    ],
-    "earnings_winners": [
-      {
-        "symbol": "IDFCFIRSTB",
-        "name": "IDFC First Bank Ltd.",
-        "sector": "Financial Services",
-        "score": 100,
-        "confidence": 50,
-        "risk": 50,
-        "why": "Latest quarterly earnings growth of 201.7%.",
-        "cmp": 86.5,
-        "entry": 86.5,
-        "target": 88.97,
-        "upside_pct": 2.86,
-        "signal": "Earnings",
-        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=IDFCFIRSTB",
-        "stats": {
-          "ret_1m_pct": 15.75,
-          "ret_3m_pct": 1.66,
-          "dist_from_52w_high_pct": -2.78,
-          "volatility_ann_pct": 32.74
-        }
-      },
-      {
-        "symbol": "MOTILALOFS",
-        "name": "Motilal Oswal Financial Services Ltd.",
-        "sector": "Financial Services",
-        "score": 96,
-        "confidence": 50,
-        "risk": 79,
-        "why": "Latest quarterly earnings growth of 198.2%.",
-        "cmp": 1240.7,
-        "entry": 1240.7,
-        "target": 1248.0,
-        "upside_pct": 0.59,
-        "signal": "Earnings",
-        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=MOTILALOFS",
-        "stats": {
-          "ret_1m_pct": 22.48,
-          "ret_3m_pct": 21.92,
-          "dist_from_52w_high_pct": -0.58,
-          "volatility_ann_pct": 40.66
-        }
-      },
-      {
-        "symbol": "MCX",
-        "name": "Multi Commodity Exchange of India Ltd.",
-        "sector": "Financial Services",
-        "score": 92,
-        "confidence": 50,
-        "risk": 83,
-        "why": "Latest quarterly earnings growth of 130.2%.",
-        "cmp": 4112.3,
-        "entry": 4112.3,
-        "target": 4112.3,
-        "upside_pct": 0.0,
-        "signal": "Earnings",
-        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=MCX",
-        "stats": {
-          "ret_1m_pct": 24.05,
-          "ret_3m_pct": 25.15,
-          "dist_from_52w_high_pct": 0.0,
-          "volatility_ann_pct": 40.71
-        }
-      },
-      {
-        "symbol": "LAURUSLABS",
-        "name": "Laurus Labs Ltd.",
-        "sector": "Healthcare",
-        "score": 88,
-        "confidence": 50,
-        "risk": 54,
-        "why": "Latest quarterly earnings growth of 126.4%.",
-        "cmp": 2592.0,
-        "entry": 2592.0,
-        "target": 2592.0,
-        "upside_pct": 0.0,
-        "signal": "Earnings",
-        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=LAURUSLABS",
-        "stats": {
-          "ret_1m_pct": 11.59,
-          "ret_3m_pct": 39.12,
-          "dist_from_52w_high_pct": 0.0,
-          "volatility_ann_pct": 32.8
-        }
-      },
-      {
-        "symbol": "KALYANKJIL",
-        "name": "Kalyan Jewellers India Ltd.",
-        "sector": "Consumer Durables",
-        "score": 83,
-        "confidence": 50,
-        "risk": 96,
-        "why": "Latest quarterly earnings growth of 63.9%.",
-        "cmp": 677.5,
-        "entry": 677.5,
-        "target": 710.95,
-        "upside_pct": 4.94,
-        "signal": "Earnings",
-        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=KALYANKJIL",
-        "stats": {
-          "ret_1m_pct": 28.06,
-          "ret_3m_pct": 15.3,
-          "dist_from_52w_high_pct": -4.7,
-          "volatility_ann_pct": 51.76
-        }
-      },
-      {
-        "symbol": "DIVISLAB",
-        "name": "Divi's Laboratories Ltd.",
-        "sector": "Healthcare",
-        "score": 79,
-        "confidence": 50,
-        "risk": 25,
-        "why": "Latest quarterly earnings growth of 63.6%.",
-        "cmp": 12841.0,
-        "entry": 12841.0,
-        "target": 12841.0,
-        "upside_pct": 0.0,
-        "signal": "Earnings",
-        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=DIVISLAB",
-        "stats": {
-          "ret_1m_pct": 27.93,
-          "ret_3m_pct": 39.27,
-          "dist_from_52w_high_pct": 0.0,
-          "volatility_ann_pct": 27.85
-        }
-      },
-      {
-        "symbol": "GROWW",
-        "name": "Billionbrains Garage Ventures Ltd.",
-        "sector": "Financial Services",
-        "score": 75,
-        "confidence": 50,
-        "risk": 88,
-        "why": "Latest quarterly earnings growth of 54.0%.",
-        "cmp": 241.09,
-        "entry": 241.09,
-        "target": 241.09,
-        "upside_pct": 0.0,
-        "signal": "Earnings",
-        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=GROWW",
-        "stats": {
-          "ret_1m_pct": 16.34,
-          "ret_3m_pct": 26.97,
-          "dist_from_52w_high_pct": 0.0,
-          "volatility_ann_pct": 41.37
+          "ret_1m_pct": 3.65,
+          "ret_3m_pct": 23.89,
+          "dist_from_52w_high_pct": -1.53,
+          "volatility_ann_pct": 25.9
         }
       },
       {
         "symbol": "BSE",
         "name": "BSE Ltd.",
         "sector": "Financial Services",
-        "score": 71,
-        "confidence": 50,
-        "risk": 75,
-        "why": "Latest quarterly earnings growth of 44.9%.",
-        "cmp": 4121.4,
-        "entry": 4121.4,
+        "score": 88,
+        "confidence": 70,
+        "risk": 84,
+        "why": "Up 23.37% over 3 months, trading above both its 50-day and 200-day averages.",
+        "cmp": 4078.9,
+        "entry": 4078.9,
         "target": 4391.73,
-        "upside_pct": 6.56,
-        "signal": "Earnings",
+        "upside_pct": 7.67,
+        "signal": "Momentum",
         "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=BSE",
         "stats": {
-          "ret_1m_pct": 14.44,
-          "ret_3m_pct": 30.09,
-          "dist_from_52w_high_pct": -6.16,
-          "volatility_ann_pct": 37.51
+          "ret_1m_pct": 7.62,
+          "ret_3m_pct": 23.37,
+          "dist_from_52w_high_pct": -7.12,
+          "volatility_ann_pct": 37.46
+        }
+      }
+    ],
+    "breakout_candidates": [
+      {
+        "symbol": "PNB",
+        "name": "Punjab National Bank",
+        "sector": "Financial Services",
+        "score": 100,
+        "confidence": 60,
+        "risk": 50,
+        "why": "Within 2.27% of its 52-week high, on 1.92x average volume.",
+        "cmp": 151.8,
+        "entry": 151.8,
+        "target": 155.33,
+        "upside_pct": 2.33,
+        "signal": "Breakout",
+        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=PNB",
+        "stats": {
+          "ret_1m_pct": 20.38,
+          "ret_3m_pct": 30.5,
+          "dist_from_52w_high_pct": -2.27,
+          "volatility_ann_pct": 28.63
+        }
+      },
+      {
+        "symbol": "BANKINDIA",
+        "name": "Bank of India",
+        "sector": "Financial Services",
+        "score": 75,
+        "confidence": 60,
+        "risk": 75,
+        "why": "Within 0.0% of its 52-week high, on 1.73x average volume.",
+        "cmp": 175.29,
+        "entry": 175.29,
+        "target": 175.29,
+        "upside_pct": 0.0,
+        "signal": "Breakout",
+        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=BANKINDIA",
+        "stats": {
+          "ret_1m_pct": 26.11,
+          "ret_3m_pct": 20.89,
+          "dist_from_52w_high_pct": 0.0,
+          "volatility_ann_pct": 34.41
+        }
+      },
+      {
+        "symbol": "CIPLA",
+        "name": "Cipla Ltd.",
+        "sector": "Healthcare",
+        "score": 50,
+        "confidence": 60,
+        "risk": 25,
+        "why": "Within 1.88% of its 52-week high, on 1.6x average volume.",
+        "cmp": 1488.0,
+        "entry": 1488.0,
+        "target": 1516.57,
+        "upside_pct": 1.92,
+        "signal": "Breakout",
+        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=CIPLA",
+        "stats": {
+          "ret_1m_pct": 5.98,
+          "ret_3m_pct": 6.69,
+          "dist_from_52w_high_pct": -1.88,
+          "volatility_ann_pct": 20.46
+        }
+      },
+      {
+        "symbol": "COFORGE",
+        "name": "Coforge Ltd.",
+        "sector": "Information Technology",
+        "score": 25,
+        "confidence": 60,
+        "risk": 100,
+        "why": "Within 0.0% of its 52-week high, on 1.51x average volume.",
+        "cmp": 2252.0,
+        "entry": 2252.0,
+        "target": 2252.0,
+        "upside_pct": 0.0,
+        "signal": "Breakout",
+        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=COFORGE",
+        "stats": {
+          "ret_1m_pct": 8.32,
+          "ret_3m_pct": 14.21,
+          "dist_from_52w_high_pct": 0.0,
+          "volatility_ann_pct": 40.23
+        }
+      }
+    ],
+    "turnaround_stories": [
+      {
+        "symbol": "TCS",
+        "name": "Tata Consultancy Services Ltd.",
+        "sector": "Information Technology",
+        "score": 100,
+        "confidence": 55,
+        "risk": 36,
+        "why": "Up 35.85% from its 6-month low, still 16.4% below its 52-week high.",
+        "cmp": 2664.6,
+        "entry": 2664.6,
+        "target": 3187.34,
+        "upside_pct": 19.62,
+        "signal": "Turnaround",
+        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=TCS",
+        "stats": {
+          "ret_1m_pct": 6.77,
+          "ret_3m_pct": 15.46,
+          "dist_from_52w_high_pct": -16.4,
+          "volatility_ann_pct": 31.68
         }
       },
       {
         "symbol": "POLICYBZR",
         "name": "PB Fintech Ltd.",
         "sector": "Financial Services",
-        "score": 67,
-        "confidence": 50,
+        "score": 91,
+        "confidence": 55,
         "risk": 100,
-        "why": "Latest quarterly earnings growth of 42.7%.",
-        "cmp": 1206.9,
-        "entry": 1206.9,
+        "why": "Up 30.28% from its 6-month low, still 38.23% below its 52-week high.",
+        "cmp": 1209.0,
+        "entry": 1209.0,
         "target": 1957.3,
-        "upside_pct": 62.18,
-        "signal": "Earnings",
+        "upside_pct": 61.89,
+        "signal": "Turnaround",
         "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=POLICYBZR",
         "stats": {
-          "ret_1m_pct": 25.07,
-          "ret_3m_pct": -34.83,
-          "dist_from_52w_high_pct": -38.34,
-          "volatility_ann_pct": 53.36
+          "ret_1m_pct": 24.38,
+          "ret_3m_pct": -35.35,
+          "dist_from_52w_high_pct": -38.23,
+          "volatility_ann_pct": 53.25
         }
       },
       {
-        "symbol": "AXISBANK",
-        "name": "Axis Bank Ltd.",
-        "sector": "Financial Services",
-        "score": 62,
-        "confidence": 50,
-        "risk": 21,
-        "why": "Latest quarterly earnings growth of 39.4%.",
-        "cmp": 1443.0,
-        "entry": 1443.0,
-        "target": 1446.0,
-        "upside_pct": 0.21,
-        "signal": "Earnings",
-        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=AXISBANK",
+        "symbol": "TRENT",
+        "name": "Trent Ltd.",
+        "sector": "Consumer Services",
+        "score": 82,
+        "confidence": 55,
+        "risk": 91,
+        "why": "Up 28.72% from its 6-month low, still 22.46% below its 52-week high.",
+        "cmp": 3321.1,
+        "entry": 3321.1,
+        "target": 4283.27,
+        "upside_pct": 28.97,
+        "signal": "Turnaround",
+        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=TRENT",
         "stats": {
-          "ret_1m_pct": 17.13,
-          "ret_3m_pct": 15.08,
-          "dist_from_52w_high_pct": -0.21,
-          "volatility_ann_pct": 26.63
+          "ret_1m_pct": 8.71,
+          "ret_3m_pct": 17.95,
+          "dist_from_52w_high_pct": -22.46,
+          "volatility_ann_pct": 49.14
+        }
+      },
+      {
+        "symbol": "WIPRO",
+        "name": "Wipro Ltd.",
+        "sector": "Information Technology",
+        "score": 73,
+        "confidence": 55,
+        "risk": 18,
+        "why": "Up 28.13% from its 6-month low, still 23.56% below its 52-week high.",
+        "cmp": 200.9,
+        "entry": 200.9,
+        "target": 262.81,
+        "upside_pct": 30.82,
+        "signal": "Turnaround",
+        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=WIPRO",
+        "stats": {
+          "ret_1m_pct": 1.26,
+          "ret_3m_pct": 14.33,
+          "dist_from_52w_high_pct": -23.56,
+          "volatility_ann_pct": 27.73
+        }
+      },
+      {
+        "symbol": "VOLTAS",
+        "name": "Voltas Ltd.",
+        "sector": "Consumer Durables",
+        "score": 64,
+        "confidence": 55,
+        "risk": 55,
+        "why": "Up 27.33% from its 6-month low, still 22.59% below its 52-week high.",
+        "cmp": 1204.8,
+        "entry": 1204.8,
+        "target": 1556.41,
+        "upside_pct": 29.18,
+        "signal": "Turnaround",
+        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=VOLTAS",
+        "stats": {
+          "ret_1m_pct": 8.02,
+          "ret_3m_pct": 2.28,
+          "dist_from_52w_high_pct": -22.59,
+          "volatility_ann_pct": 33.89
+        }
+      },
+      {
+        "symbol": "LTM",
+        "name": "LTM Ltd.",
+        "sector": "Information Technology",
+        "score": 55,
+        "confidence": 55,
+        "risk": 73,
+        "why": "Up 27.1% from its 6-month low, still 28.87% below its 52-week high.",
+        "cmp": 4470.5,
+        "entry": 4470.5,
+        "target": 6285.29,
+        "upside_pct": 40.59,
+        "signal": "Turnaround",
+        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=LTM",
+        "stats": {
+          "ret_1m_pct": 1.76,
+          "ret_3m_pct": -1.39,
+          "dist_from_52w_high_pct": -28.87,
+          "volatility_ann_pct": 34.78
+        }
+      },
+      {
+        "symbol": "INFY",
+        "name": "Infosys Ltd.",
+        "sector": "Information Technology",
+        "score": 45,
+        "confidence": 55,
+        "risk": 45,
+        "why": "Up 26.85% from its 6-month low, still 24.43% below its 52-week high.",
+        "cmp": 1221.9,
+        "entry": 1221.9,
+        "target": 1616.97,
+        "upside_pct": 32.33,
+        "signal": "Turnaround",
+        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=INFY",
+        "stats": {
+          "ret_1m_pct": 4.67,
+          "ret_3m_pct": 10.58,
+          "dist_from_52w_high_pct": -24.43,
+          "volatility_ann_pct": 32.71
+        }
+      },
+      {
+        "symbol": "ENRIN",
+        "name": "Siemens Energy India Ltd.",
+        "sector": "Capital Goods",
+        "score": 36,
+        "confidence": 55,
+        "risk": 82,
+        "why": "Up 23.81% from its 6-month low, still 15.16% below its 52-week high.",
+        "cmp": 3285.0,
+        "entry": 3285.0,
+        "target": 3872.1,
+        "upside_pct": 17.87,
+        "signal": "Turnaround",
+        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=ENRIN",
+        "stats": {
+          "ret_1m_pct": 14.9,
+          "ret_3m_pct": 4.11,
+          "dist_from_52w_high_pct": -15.16,
+          "volatility_ann_pct": 42.02
+        }
+      },
+      {
+        "symbol": "IREDA",
+        "name": "Indian Renewable Energy Development Agency Ltd.",
+        "sector": "Financial Services",
+        "score": 27,
+        "confidence": 55,
+        "risk": 64,
+        "why": "Up 22.88% from its 6-month low, still 15.62% below its 52-week high.",
+        "cmp": 122.27,
+        "entry": 122.27,
+        "target": 144.9,
+        "upside_pct": 18.51,
+        "signal": "Turnaround",
+        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=IREDA",
+        "stats": {
+          "ret_1m_pct": 11.0,
+          "ret_3m_pct": 8.92,
+          "dist_from_52w_high_pct": -15.62,
+          "volatility_ann_pct": 33.95
+        }
+      },
+      {
+        "symbol": "MARUTI",
+        "name": "Maruti Suzuki India Ltd.",
+        "sector": "Automobile and Auto Components",
+        "score": 18,
+        "confidence": 55,
+        "risk": 9,
+        "why": "Up 21.67% from its 6-month low, still 20.61% below its 52-week high.",
+        "cmp": 13591.0,
+        "entry": 13591.0,
+        "target": 17120.06,
+        "upside_pct": 25.97,
+        "signal": "Turnaround",
+        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=MARUTI",
+        "stats": {
+          "ret_1m_pct": 7.42,
+          "ret_3m_pct": 5.71,
+          "dist_from_52w_high_pct": -20.61,
+          "volatility_ann_pct": 26.47
+        }
+      }
+    ],
+    "emerging_leaders": [
+      {
+        "symbol": "DIVISLAB",
+        "name": "Divi's Laboratories Ltd.",
+        "sector": "Healthcare",
+        "score": 100,
+        "confidence": 55,
+        "risk": 11,
+        "why": "Mid-cap (outside Nifty 50), up 26.97% in the past month, top quartile of the universe.",
+        "cmp": 12875.0,
+        "entry": 12875.0,
+        "target": 12875.0,
+        "upside_pct": 0.0,
+        "signal": "Emerging",
+        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=DIVISLAB",
+        "stats": {
+          "ret_1m_pct": 26.97,
+          "ret_3m_pct": 39.19,
+          "dist_from_52w_high_pct": 0.0,
+          "volatility_ann_pct": 27.79
+        }
+      },
+      {
+        "symbol": "BANKINDIA",
+        "name": "Bank of India",
+        "sector": "Financial Services",
+        "score": 97,
+        "confidence": 55,
+        "risk": 66,
+        "why": "Mid-cap (outside Nifty 50), up 26.11% in the past month, top quartile of the universe.",
+        "cmp": 175.29,
+        "entry": 175.29,
+        "target": 175.29,
+        "upside_pct": 0.0,
+        "signal": "Emerging",
+        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=BANKINDIA",
+        "stats": {
+          "ret_1m_pct": 26.11,
+          "ret_3m_pct": 20.89,
+          "dist_from_52w_high_pct": 0.0,
+          "volatility_ann_pct": 34.41
+        }
+      },
+      {
+        "symbol": "POLICYBZR",
+        "name": "PB Fintech Ltd.",
+        "sector": "Financial Services",
+        "score": 95,
+        "confidence": 55,
+        "risk": 97,
+        "why": "Mid-cap (outside Nifty 50), up 24.38% in the past month, top quartile of the universe.",
+        "cmp": 1209.0,
+        "entry": 1209.0,
+        "target": 1957.3,
+        "upside_pct": 61.89,
+        "signal": "Emerging",
+        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=POLICYBZR",
+        "stats": {
+          "ret_1m_pct": 24.38,
+          "ret_3m_pct": -35.35,
+          "dist_from_52w_high_pct": -38.23,
+          "volatility_ann_pct": 53.25
+        }
+      },
+      {
+        "symbol": "KALYANKJIL",
+        "name": "Kalyan Jewellers India Ltd.",
+        "sector": "Consumer Durables",
+        "score": 92,
+        "confidence": 55,
+        "risk": 95,
+        "why": "Mid-cap (outside Nifty 50), up 23.04% in the past month, top quartile of the universe.",
+        "cmp": 689.0,
+        "entry": 689.0,
+        "target": 710.95,
+        "upside_pct": 3.19,
+        "signal": "Emerging",
+        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=KALYANKJIL",
+        "stats": {
+          "ret_1m_pct": 23.04,
+          "ret_3m_pct": 18.2,
+          "dist_from_52w_high_pct": -3.09,
+          "volatility_ann_pct": 51.67
+        }
+      },
+      {
+        "symbol": "MCX",
+        "name": "Multi Commodity Exchange of India Ltd.",
+        "sector": "Financial Services",
+        "score": 89,
+        "confidence": 55,
+        "risk": 84,
+        "why": "Mid-cap (outside Nifty 50), up 20.97% in the past month, top quartile of the universe.",
+        "cmp": 4072.0,
+        "entry": 4072.0,
+        "target": 4112.3,
+        "upside_pct": 0.99,
+        "signal": "Emerging",
+        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=MCX",
+        "stats": {
+          "ret_1m_pct": 20.97,
+          "ret_3m_pct": 28.45,
+          "dist_from_52w_high_pct": -0.98,
+          "volatility_ann_pct": 40.64
+        }
+      },
+      {
+        "symbol": "PNB",
+        "name": "Punjab National Bank",
+        "sector": "Financial Services",
+        "score": 87,
+        "confidence": 55,
+        "risk": 18,
+        "why": "Mid-cap (outside Nifty 50), up 20.38% in the past month, top quartile of the universe.",
+        "cmp": 151.8,
+        "entry": 151.8,
+        "target": 155.33,
+        "upside_pct": 2.33,
+        "signal": "Emerging",
+        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=PNB",
+        "stats": {
+          "ret_1m_pct": 20.38,
+          "ret_3m_pct": 30.5,
+          "dist_from_52w_high_pct": -2.27,
+          "volatility_ann_pct": 28.63
+        }
+      },
+      {
+        "symbol": "GLENMARK",
+        "name": "Glenmark Pharmaceuticals Ltd.",
+        "sector": "Healthcare",
+        "score": 84,
+        "confidence": 55,
+        "risk": 26,
+        "why": "Mid-cap (outside Nifty 50), up 19.95% in the past month, top quartile of the universe.",
+        "cmp": 2977.0,
+        "entry": 2977.0,
+        "target": 3015.6,
+        "upside_pct": 1.3,
+        "signal": "Emerging",
+        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=GLENMARK",
+        "stats": {
+          "ret_1m_pct": 19.95,
+          "ret_3m_pct": 21.07,
+          "dist_from_52w_high_pct": -1.28,
+          "volatility_ann_pct": 29.29
+        }
+      },
+      {
+        "symbol": "LAURUSLABS",
+        "name": "Laurus Labs Ltd.",
+        "sector": "Healthcare",
+        "score": 82,
+        "confidence": 55,
+        "risk": 55,
+        "why": "Mid-cap (outside Nifty 50), up 17.36% in the past month, top quartile of the universe.",
+        "cmp": 2752.0,
+        "entry": 2752.0,
+        "target": 2752.0,
+        "upside_pct": 0.0,
+        "signal": "Emerging",
+        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=LAURUSLABS",
+        "stats": {
+          "ret_1m_pct": 17.36,
+          "ret_3m_pct": 47.35,
+          "dist_from_52w_high_pct": 0.0,
+          "volatility_ann_pct": 33.25
+        }
+      },
+      {
+        "symbol": "BANKBARODA",
+        "name": "Bank of Baroda",
+        "sector": "Financial Services",
+        "score": 79,
+        "confidence": 55,
+        "risk": 32,
+        "why": "Mid-cap (outside Nifty 50), up 17.09% in the past month, top quartile of the universe.",
+        "cmp": 292.35,
+        "entry": 292.35,
+        "target": 314.28,
+        "upside_pct": 7.5,
+        "signal": "Emerging",
+        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=BANKBARODA",
+        "stats": {
+          "ret_1m_pct": 17.09,
+          "ret_3m_pct": 21.59,
+          "dist_from_52w_high_pct": -6.98,
+          "volatility_ann_pct": 29.47
+        }
+      },
+      {
+        "symbol": "MAHABANK",
+        "name": "Bank of Maharashtra",
+        "sector": "Financial Services",
+        "score": 76,
+        "confidence": 55,
+        "risk": 71,
+        "why": "Mid-cap (outside Nifty 50), up 16.22% in the past month, top quartile of the universe.",
+        "cmp": 98.9,
+        "entry": 98.9,
+        "target": 99.99,
+        "upside_pct": 1.1,
+        "signal": "Emerging",
+        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=MAHABANK",
+        "stats": {
+          "ret_1m_pct": 16.22,
+          "ret_3m_pct": 14.57,
+          "dist_from_52w_high_pct": -1.09,
+          "volatility_ann_pct": 36.6
+        }
+      }
+    ],
+    "undervalued_quality": [
+      {
+        "symbol": "MAHABANK",
+        "name": "Bank of Maharashtra",
+        "sector": "Financial Services",
+        "score": 100,
+        "confidence": 50,
+        "risk": 50,
+        "why": "P/E of 9.6 (below the shortlist median) with ROE of 23.3%.",
+        "cmp": 98.9,
+        "entry": 98.9,
+        "target": 99.99,
+        "upside_pct": 1.1,
+        "signal": "Value",
+        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=MAHABANK",
+        "stats": {
+          "ret_1m_pct": 16.22,
+          "ret_3m_pct": 14.57,
+          "dist_from_52w_high_pct": -1.09,
+          "volatility_ann_pct": 36.6
+        }
+      },
+      {
+        "symbol": "TECHM",
+        "name": "Tech Mahindra Ltd.",
+        "sector": "Information Technology",
+        "score": 75,
+        "confidence": 50,
+        "risk": 25,
+        "why": "P/E of 15.4 (below the shortlist median) with ROE of 19.2%.",
+        "cmp": 963.05,
+        "entry": 963.05,
+        "target": 963.05,
+        "upside_pct": 0.0,
+        "signal": "Value",
+        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=TECHM",
+        "stats": {
+          "ret_1m_pct": 5.67,
+          "ret_3m_pct": 21.53,
+          "dist_from_52w_high_pct": 0.0,
+          "volatility_ann_pct": 31.16
+        }
+      },
+      {
+        "symbol": "MOTILALOFS",
+        "name": "Motilal Oswal Financial Services Ltd.",
+        "sector": "Financial Services",
+        "score": 50,
+        "confidence": 50,
+        "risk": 75,
+        "why": "P/E of 27.8 (below the shortlist median) with ROE of 18.9%.",
+        "cmp": 1223.9,
+        "entry": 1223.9,
+        "target": 1248.0,
+        "upside_pct": 1.97,
+        "signal": "Value",
+        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=MOTILALOFS",
+        "stats": {
+          "ret_1m_pct": 11.77,
+          "ret_3m_pct": 20.84,
+          "dist_from_52w_high_pct": -1.93,
+          "volatility_ann_pct": 40.61
+        }
+      },
+      {
+        "symbol": "KALYANKJIL",
+        "name": "Kalyan Jewellers India Ltd.",
+        "sector": "Consumer Durables",
+        "score": 25,
+        "confidence": 50,
+        "risk": 100,
+        "why": "P/E of 45.6 (below the shortlist median) with ROE of 26.7%.",
+        "cmp": 689.0,
+        "entry": 689.0,
+        "target": 710.95,
+        "upside_pct": 3.19,
+        "signal": "Value",
+        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=KALYANKJIL",
+        "stats": {
+          "ret_1m_pct": 23.04,
+          "ret_3m_pct": 18.2,
+          "dist_from_52w_high_pct": -3.09,
+          "volatility_ann_pct": 51.67
+        }
+      }
+    ],
+    "earnings_winners": [
+      {
+        "symbol": "MOTILALOFS",
+        "name": "Motilal Oswal Financial Services Ltd.",
+        "sector": "Financial Services",
+        "score": 100,
+        "confidence": 50,
+        "risk": 77,
+        "why": "Latest quarterly earnings growth of 198.2%.",
+        "cmp": 1223.9,
+        "entry": 1223.9,
+        "target": 1248.0,
+        "upside_pct": 1.97,
+        "signal": "Earnings",
+        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=MOTILALOFS",
+        "stats": {
+          "ret_1m_pct": 11.77,
+          "ret_3m_pct": 20.84,
+          "dist_from_52w_high_pct": -1.93,
+          "volatility_ann_pct": 40.61
+        }
+      },
+      {
+        "symbol": "MCX",
+        "name": "Multi Commodity Exchange of India Ltd.",
+        "sector": "Financial Services",
+        "score": 96,
+        "confidence": 50,
+        "risk": 81,
+        "why": "Latest quarterly earnings growth of 130.2%.",
+        "cmp": 4072.0,
+        "entry": 4072.0,
+        "target": 4112.3,
+        "upside_pct": 0.99,
+        "signal": "Earnings",
+        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=MCX",
+        "stats": {
+          "ret_1m_pct": 20.97,
+          "ret_3m_pct": 28.45,
+          "dist_from_52w_high_pct": -0.98,
+          "volatility_ann_pct": 40.64
+        }
+      },
+      {
+        "symbol": "LAURUSLABS",
+        "name": "Laurus Labs Ltd.",
+        "sector": "Healthcare",
+        "score": 92,
+        "confidence": 50,
+        "risk": 54,
+        "why": "Latest quarterly earnings growth of 126.4%.",
+        "cmp": 2752.0,
+        "entry": 2752.0,
+        "target": 2752.0,
+        "upside_pct": 0.0,
+        "signal": "Earnings",
+        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=LAURUSLABS",
+        "stats": {
+          "ret_1m_pct": 17.36,
+          "ret_3m_pct": 47.35,
+          "dist_from_52w_high_pct": 0.0,
+          "volatility_ann_pct": 33.25
+        }
+      },
+      {
+        "symbol": "ENRIN",
+        "name": "Siemens Energy India Ltd.",
+        "sector": "Capital Goods",
+        "score": 88,
+        "confidence": 50,
+        "risk": 88,
+        "why": "Latest quarterly earnings growth of 81.5%.",
+        "cmp": 3285.0,
+        "entry": 3285.0,
+        "target": 3872.1,
+        "upside_pct": 17.87,
+        "signal": "Earnings",
+        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=ENRIN",
+        "stats": {
+          "ret_1m_pct": 14.9,
+          "ret_3m_pct": 4.11,
+          "dist_from_52w_high_pct": -15.16,
+          "volatility_ann_pct": 42.02
+        }
+      },
+      {
+        "symbol": "KALYANKJIL",
+        "name": "Kalyan Jewellers India Ltd.",
+        "sector": "Consumer Durables",
+        "score": 85,
+        "confidence": 50,
+        "risk": 96,
+        "why": "Latest quarterly earnings growth of 63.9%.",
+        "cmp": 689.0,
+        "entry": 689.0,
+        "target": 710.95,
+        "upside_pct": 3.19,
+        "signal": "Earnings",
+        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=KALYANKJIL",
+        "stats": {
+          "ret_1m_pct": 23.04,
+          "ret_3m_pct": 18.2,
+          "dist_from_52w_high_pct": -3.09,
+          "volatility_ann_pct": 51.67
+        }
+      },
+      {
+        "symbol": "DIVISLAB",
+        "name": "Divi's Laboratories Ltd.",
+        "sector": "Healthcare",
+        "score": 81,
+        "confidence": 50,
+        "risk": 27,
+        "why": "Latest quarterly earnings growth of 63.6%.",
+        "cmp": 12875.0,
+        "entry": 12875.0,
+        "target": 12875.0,
+        "upside_pct": 0.0,
+        "signal": "Earnings",
+        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=DIVISLAB",
+        "stats": {
+          "ret_1m_pct": 26.97,
+          "ret_3m_pct": 39.19,
+          "dist_from_52w_high_pct": 0.0,
+          "volatility_ann_pct": 27.79
+        }
+      },
+      {
+        "symbol": "GROWW",
+        "name": "Billionbrains Garage Ventures Ltd.",
+        "sector": "Financial Services",
+        "score": 77,
+        "confidence": 50,
+        "risk": 85,
+        "why": "Latest quarterly earnings growth of 54.0%.",
+        "cmp": 236.34,
+        "entry": 236.34,
+        "target": 241.09,
+        "upside_pct": 2.01,
+        "signal": "Earnings",
+        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=GROWW",
+        "stats": {
+          "ret_1m_pct": 5.56,
+          "ret_3m_pct": 24.23,
+          "dist_from_52w_high_pct": -1.97,
+          "volatility_ann_pct": 41.34
+        }
+      },
+      {
+        "symbol": "BOSCHLTD",
+        "name": "Bosch Ltd.",
+        "sector": "Automobile and Auto Components",
+        "score": 73,
+        "confidence": 50,
+        "risk": 46,
+        "why": "Latest quarterly earnings growth of 51.6%.",
+        "cmp": 56300.0,
+        "entry": 56300.0,
+        "target": 56300.0,
+        "upside_pct": 0.0,
+        "signal": "Earnings",
+        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=BOSCHLTD",
+        "stats": {
+          "ret_1m_pct": 7.29,
+          "ret_3m_pct": 19.79,
+          "dist_from_52w_high_pct": 0.0,
+          "volatility_ann_pct": 31.66
+        }
+      },
+      {
+        "symbol": "BSE",
+        "name": "BSE Ltd.",
+        "sector": "Financial Services",
+        "score": 69,
+        "confidence": 50,
+        "risk": 73,
+        "why": "Latest quarterly earnings growth of 44.9%.",
+        "cmp": 4078.9,
+        "entry": 4078.9,
+        "target": 4391.73,
+        "upside_pct": 7.67,
+        "signal": "Earnings",
+        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=BSE",
+        "stats": {
+          "ret_1m_pct": 7.62,
+          "ret_3m_pct": 23.37,
+          "dist_from_52w_high_pct": -7.12,
+          "volatility_ann_pct": 37.46
+        }
+      },
+      {
+        "symbol": "POLICYBZR",
+        "name": "PB Fintech Ltd.",
+        "sector": "Financial Services",
+        "score": 65,
+        "confidence": 50,
+        "risk": 100,
+        "why": "Latest quarterly earnings growth of 42.7%.",
+        "cmp": 1209.0,
+        "entry": 1209.0,
+        "target": 1957.3,
+        "upside_pct": 61.89,
+        "signal": "Earnings",
+        "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=POLICYBZR",
+        "stats": {
+          "ret_1m_pct": 24.38,
+          "ret_3m_pct": -35.35,
+          "dist_from_52w_high_pct": -38.23,
+          "volatility_ann_pct": 53.25
         }
       }
     ]
   },
   "consolidated_top": [
     {
-      "symbol": "DIVISLAB",
-      "name": "Divi's Laboratories Ltd.",
-      "sector": "Healthcare",
-      "score": 100,
-      "confidence": 70,
-      "risk": 29,
-      "why": "Up 39.27% over 3 months, trading above both its 50-day and 200-day averages.",
-      "cmp": 12841.0,
-      "entry": 12841.0,
-      "target": 12841.0,
-      "upside_pct": 0.0,
-      "signal": "Momentum",
-      "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=DIVISLAB",
-      "stats": {
-        "ret_1m_pct": 27.93,
-        "ret_3m_pct": 39.27,
-        "dist_from_52w_high_pct": 0.0,
-        "volatility_ann_pct": 27.85
-      },
-      "category": "momentum_leaders",
-      "matched_categories": [
-        {
-          "category": "momentum_leaders",
-          "why": "Up 39.27% over 3 months, trading above both its 50-day and 200-day averages."
-        },
-        {
-          "category": "emerging_leaders",
-          "why": "Mid-cap (outside Nifty 50), up 27.93% in the past month, top quartile of the universe."
-        },
-        {
-          "category": "earnings_winners",
-          "why": "Latest quarterly earnings growth of 63.6%."
-        }
-      ],
-      "bear_case": [
-        "Trading at or within 1% of its 52-week high -- limited room before a fresh high, more room to fall back if sentiment turns."
-      ]
-    },
-    {
-      "symbol": "PNB",
-      "name": "Punjab National Bank",
-      "sector": "Financial Services",
-      "score": 100,
-      "confidence": 50,
-      "risk": 40,
-      "why": "P/E of 7.6 (below the shortlist median) with ROE of 15.1%.",
-      "cmp": 149.1,
-      "entry": 149.1,
-      "target": 155.33,
-      "upside_pct": 4.18,
-      "signal": "Value",
-      "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=PNB",
-      "stats": {
-        "ret_1m_pct": 21.79,
-        "ret_3m_pct": 27.44,
-        "dist_from_52w_high_pct": -4.01,
-        "volatility_ann_pct": 28.64
-      },
-      "category": "undervalued_quality",
-      "matched_categories": [
-        {
-          "category": "momentum_leaders",
-          "why": "Up 27.44% over 3 months, trading above both its 50-day and 200-day averages."
-        },
-        {
-          "category": "emerging_leaders",
-          "why": "Mid-cap (outside Nifty 50), up 21.79% in the past month, top quartile of the universe."
-        },
-        {
-          "category": "undervalued_quality",
-          "why": "P/E of 7.6 (below the shortlist median) with ROE of 15.1%."
-        }
-      ],
-      "bear_case": [
-        "Lower-confidence category (technical pattern only, or thin fundamentals data) -- worth independent verification."
-      ]
-    },
-    {
-      "symbol": "BANKINDIA",
-      "name": "Bank of India",
-      "sector": "Financial Services",
-      "score": 100,
-      "confidence": 60,
-      "risk": 100,
-      "why": "Within 1.75% of its 52-week high, on 1.63x average volume.",
-      "cmp": 168.59,
-      "entry": 168.59,
-      "target": 171.59,
-      "upside_pct": 1.78,
-      "signal": "Breakout",
-      "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=BANKINDIA",
-      "stats": {
-        "ret_1m_pct": 25.91,
-        "ret_3m_pct": 17.81,
-        "dist_from_52w_high_pct": -1.75,
-        "volatility_ann_pct": 34.25
-      },
-      "category": "breakout_candidates",
-      "matched_categories": [
-        {
-          "category": "breakout_candidates",
-          "why": "Within 1.75% of its 52-week high, on 1.63x average volume."
-        },
-        {
-          "category": "emerging_leaders",
-          "why": "Mid-cap (outside Nifty 50), up 25.91% in the past month, top quartile of the universe."
-        }
-      ],
-      "bear_case": [
-        "No specific caution flags from current rules -- still do your own diligence; this is a screener, not certainty."
-      ]
-    },
-    {
-      "symbol": "POLICYBZR",
-      "name": "PB Fintech Ltd.",
-      "sector": "Financial Services",
-      "score": 100,
-      "confidence": 55,
-      "risk": 100,
-      "why": "Up 30.05% from its 6-month low, still 38.34% below its 52-week high.",
-      "cmp": 1206.9,
-      "entry": 1206.9,
-      "target": 1957.3,
-      "upside_pct": 62.18,
-      "signal": "Turnaround",
-      "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=POLICYBZR",
-      "stats": {
-        "ret_1m_pct": 25.07,
-        "ret_3m_pct": -34.83,
-        "dist_from_52w_high_pct": -38.34,
-        "volatility_ann_pct": 53.36
-      },
-      "category": "turnaround_stories",
-      "matched_categories": [
-        {
-          "category": "turnaround_stories",
-          "why": "Up 30.05% from its 6-month low, still 38.34% below its 52-week high."
-        },
-        {
-          "category": "emerging_leaders",
-          "why": "Mid-cap (outside Nifty 50), up 25.07% in the past month, top quartile of the universe."
-        },
-        {
-          "category": "earnings_winners",
-          "why": "Latest quarterly earnings growth of 42.7%."
-        }
-      ],
-      "bear_case": [
-        "Annualised volatility of 53.36% is high -- expect larger swings in both directions, not just up.",
-        "Lower-confidence category (technical pattern only, or thin fundamentals data) -- worth independent verification."
-      ]
-    },
-    {
-      "symbol": "KALYANKJIL",
-      "name": "Kalyan Jewellers India Ltd.",
-      "sector": "Consumer Durables",
-      "score": 100,
-      "confidence": 55,
-      "risk": 95,
-      "why": "Mid-cap (outside Nifty 50), up 28.06% in the past month, top quartile of the universe.",
-      "cmp": 677.5,
-      "entry": 677.5,
-      "target": 710.95,
-      "upside_pct": 4.94,
-      "signal": "Emerging",
-      "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=KALYANKJIL",
-      "stats": {
-        "ret_1m_pct": 28.06,
-        "ret_3m_pct": 15.3,
-        "dist_from_52w_high_pct": -4.7,
-        "volatility_ann_pct": 51.76
-      },
-      "category": "emerging_leaders",
-      "matched_categories": [
-        {
-          "category": "emerging_leaders",
-          "why": "Mid-cap (outside Nifty 50), up 28.06% in the past month, top quartile of the universe."
-        },
-        {
-          "category": "earnings_winners",
-          "why": "Latest quarterly earnings growth of 63.9%."
-        }
-      ],
-      "bear_case": [
-        "Annualised volatility of 51.76% is high -- expect larger swings in both directions, not just up.",
-        "Lower-confidence category (technical pattern only, or thin fundamentals data) -- worth independent verification."
-      ]
-    },
-    {
-      "symbol": "IDFCFIRSTB",
-      "name": "IDFC First Bank Ltd.",
-      "sector": "Financial Services",
-      "score": 100,
-      "confidence": 50,
-      "risk": 50,
-      "why": "Latest quarterly earnings growth of 201.7%.",
-      "cmp": 86.5,
-      "entry": 86.5,
-      "target": 88.97,
-      "upside_pct": 2.86,
-      "signal": "Earnings",
-      "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=IDFCFIRSTB",
-      "stats": {
-        "ret_1m_pct": 15.75,
-        "ret_3m_pct": 1.66,
-        "dist_from_52w_high_pct": -2.78,
-        "volatility_ann_pct": 32.74
-      },
-      "category": "earnings_winners",
-      "matched_categories": [
-        {
-          "category": "earnings_winners",
-          "why": "Latest quarterly earnings growth of 201.7%."
-        }
-      ],
-      "bear_case": [
-        "Lower-confidence category (technical pattern only, or thin fundamentals data) -- worth independent verification.",
-        "Matched only one rule -- a single-signal pick is weaker evidence than a stock confirmed by multiple angles."
-      ]
-    },
-    {
       "symbol": "LAURUSLABS",
       "name": "Laurus Labs Ltd.",
       "sector": "Healthcare",
-      "score": 99,
+      "score": 100,
       "confidence": 70,
-      "risk": 64,
-      "why": "Up 39.12% over 3 months, trading above both its 50-day and 200-day averages.",
-      "cmp": 2592.0,
-      "entry": 2592.0,
-      "target": 2592.0,
+      "risk": 68,
+      "why": "Up 47.35% over 3 months, trading above both its 50-day and 200-day averages.",
+      "cmp": 2752.0,
+      "entry": 2752.0,
+      "target": 2752.0,
       "upside_pct": 0.0,
       "signal": "Momentum",
       "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=LAURUSLABS",
       "stats": {
-        "ret_1m_pct": 11.59,
-        "ret_3m_pct": 39.12,
+        "ret_1m_pct": 17.36,
+        "ret_3m_pct": 47.35,
         "dist_from_52w_high_pct": 0.0,
-        "volatility_ann_pct": 32.8
+        "volatility_ann_pct": 33.25
       },
       "category": "momentum_leaders",
       "matched_categories": [
         {
           "category": "momentum_leaders",
-          "why": "Up 39.12% over 3 months, trading above both its 50-day and 200-day averages."
+          "why": "Up 47.35% over 3 months, trading above both its 50-day and 200-day averages."
+        },
+        {
+          "category": "emerging_leaders",
+          "why": "Mid-cap (outside Nifty 50), up 17.36% in the past month, top quartile of the universe."
         },
         {
           "category": "earnings_winners",
@@ -1262,34 +1066,78 @@
       ]
     },
     {
-      "symbol": "BSE",
-      "name": "BSE Ltd.",
-      "sector": "Financial Services",
-      "score": 97,
-      "confidence": 70,
-      "risk": 83,
-      "why": "Up 30.09% over 3 months, trading above both its 50-day and 200-day averages.",
-      "cmp": 4121.4,
-      "entry": 4121.4,
-      "target": 4391.73,
-      "upside_pct": 6.56,
-      "signal": "Momentum",
-      "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=BSE",
+      "symbol": "DIVISLAB",
+      "name": "Divi's Laboratories Ltd.",
+      "sector": "Healthcare",
+      "score": 100,
+      "confidence": 55,
+      "risk": 11,
+      "why": "Mid-cap (outside Nifty 50), up 26.97% in the past month, top quartile of the universe.",
+      "cmp": 12875.0,
+      "entry": 12875.0,
+      "target": 12875.0,
+      "upside_pct": 0.0,
+      "signal": "Emerging",
+      "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=DIVISLAB",
       "stats": {
-        "ret_1m_pct": 14.44,
-        "ret_3m_pct": 30.09,
-        "dist_from_52w_high_pct": -6.16,
-        "volatility_ann_pct": 37.51
+        "ret_1m_pct": 26.97,
+        "ret_3m_pct": 39.19,
+        "dist_from_52w_high_pct": 0.0,
+        "volatility_ann_pct": 27.79
       },
-      "category": "momentum_leaders",
+      "category": "emerging_leaders",
       "matched_categories": [
         {
           "category": "momentum_leaders",
-          "why": "Up 30.09% over 3 months, trading above both its 50-day and 200-day averages."
+          "why": "Up 39.19% over 3 months, trading above both its 50-day and 200-day averages."
+        },
+        {
+          "category": "emerging_leaders",
+          "why": "Mid-cap (outside Nifty 50), up 26.97% in the past month, top quartile of the universe."
         },
         {
           "category": "earnings_winners",
-          "why": "Latest quarterly earnings growth of 44.9%."
+          "why": "Latest quarterly earnings growth of 63.6%."
+        }
+      ],
+      "bear_case": [
+        "Trading at or within 1% of its 52-week high -- limited room before a fresh high, more room to fall back if sentiment turns.",
+        "Lower-confidence category (technical pattern only, or thin fundamentals data) -- worth independent verification."
+      ]
+    },
+    {
+      "symbol": "PNB",
+      "name": "Punjab National Bank",
+      "sector": "Financial Services",
+      "score": 100,
+      "confidence": 60,
+      "risk": 50,
+      "why": "Within 2.27% of its 52-week high, on 1.92x average volume.",
+      "cmp": 151.8,
+      "entry": 151.8,
+      "target": 155.33,
+      "upside_pct": 2.33,
+      "signal": "Breakout",
+      "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=PNB",
+      "stats": {
+        "ret_1m_pct": 20.38,
+        "ret_3m_pct": 30.5,
+        "dist_from_52w_high_pct": -2.27,
+        "volatility_ann_pct": 28.63
+      },
+      "category": "breakout_candidates",
+      "matched_categories": [
+        {
+          "category": "momentum_leaders",
+          "why": "Up 30.5% over 3 months, trading above both its 50-day and 200-day averages."
+        },
+        {
+          "category": "breakout_candidates",
+          "why": "Within 2.27% of its 52-week high, on 1.92x average volume."
+        },
+        {
+          "category": "emerging_leaders",
+          "why": "Mid-cap (outside Nifty 50), up 20.38% in the past month, top quartile of the universe."
         }
       ],
       "bear_case": [
@@ -1297,31 +1145,94 @@
       ]
     },
     {
-      "symbol": "MOTILALOFS",
-      "name": "Motilal Oswal Financial Services Ltd.",
-      "sector": "Financial Services",
-      "score": 96,
-      "confidence": 50,
-      "risk": 79,
-      "why": "Latest quarterly earnings growth of 198.2%.",
-      "cmp": 1240.7,
-      "entry": 1240.7,
-      "target": 1248.0,
-      "upside_pct": 0.59,
-      "signal": "Earnings",
-      "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=MOTILALOFS",
+      "symbol": "TCS",
+      "name": "Tata Consultancy Services Ltd.",
+      "sector": "Information Technology",
+      "score": 100,
+      "confidence": 55,
+      "risk": 36,
+      "why": "Up 35.85% from its 6-month low, still 16.4% below its 52-week high.",
+      "cmp": 2664.6,
+      "entry": 2664.6,
+      "target": 3187.34,
+      "upside_pct": 19.62,
+      "signal": "Turnaround",
+      "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=TCS",
       "stats": {
-        "ret_1m_pct": 22.48,
-        "ret_3m_pct": 21.92,
-        "dist_from_52w_high_pct": -0.58,
-        "volatility_ann_pct": 40.66
+        "ret_1m_pct": 6.77,
+        "ret_3m_pct": 15.46,
+        "dist_from_52w_high_pct": -16.4,
+        "volatility_ann_pct": 31.68
       },
-      "category": "earnings_winners",
+      "category": "turnaround_stories",
+      "matched_categories": [
+        {
+          "category": "turnaround_stories",
+          "why": "Up 35.85% from its 6-month low, still 16.4% below its 52-week high."
+        }
+      ],
+      "bear_case": [
+        "Lower-confidence category (technical pattern only, or thin fundamentals data) -- worth independent verification.",
+        "Matched only one rule -- a single-signal pick is weaker evidence than a stock confirmed by multiple angles."
+      ]
+    },
+    {
+      "symbol": "MAHABANK",
+      "name": "Bank of Maharashtra",
+      "sector": "Financial Services",
+      "score": 100,
+      "confidence": 50,
+      "risk": 50,
+      "why": "P/E of 9.6 (below the shortlist median) with ROE of 23.3%.",
+      "cmp": 98.9,
+      "entry": 98.9,
+      "target": 99.99,
+      "upside_pct": 1.1,
+      "signal": "Value",
+      "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=MAHABANK",
+      "stats": {
+        "ret_1m_pct": 16.22,
+        "ret_3m_pct": 14.57,
+        "dist_from_52w_high_pct": -1.09,
+        "volatility_ann_pct": 36.6
+      },
+      "category": "undervalued_quality",
       "matched_categories": [
         {
           "category": "emerging_leaders",
-          "why": "Mid-cap (outside Nifty 50), up 22.48% in the past month, top quartile of the universe."
+          "why": "Mid-cap (outside Nifty 50), up 16.22% in the past month, top quartile of the universe."
         },
+        {
+          "category": "undervalued_quality",
+          "why": "P/E of 9.6 (below the shortlist median) with ROE of 23.3%."
+        }
+      ],
+      "bear_case": [
+        "Lower-confidence category (technical pattern only, or thin fundamentals data) -- worth independent verification."
+      ]
+    },
+    {
+      "symbol": "MOTILALOFS",
+      "name": "Motilal Oswal Financial Services Ltd.",
+      "sector": "Financial Services",
+      "score": 100,
+      "confidence": 50,
+      "risk": 77,
+      "why": "Latest quarterly earnings growth of 198.2%.",
+      "cmp": 1223.9,
+      "entry": 1223.9,
+      "target": 1248.0,
+      "upside_pct": 1.97,
+      "signal": "Earnings",
+      "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=MOTILALOFS",
+      "stats": {
+        "ret_1m_pct": 11.77,
+        "ret_3m_pct": 20.84,
+        "dist_from_52w_high_pct": -1.93,
+        "volatility_ann_pct": 40.61
+      },
+      "category": "earnings_winners",
+      "matched_categories": [
         {
           "category": "undervalued_quality",
           "why": "P/E of 27.8 (below the shortlist median) with ROE of 18.9%."
@@ -1332,73 +1243,173 @@
         }
       ],
       "bear_case": [
-        "Trading at or within 1% of its 52-week high -- limited room before a fresh high, more room to fall back if sentiment turns.",
-        "Annualised volatility of 40.66% is high -- expect larger swings in both directions, not just up.",
+        "Annualised volatility of 40.61% is high -- expect larger swings in both directions, not just up.",
         "Lower-confidence category (technical pattern only, or thin fundamentals data) -- worth independent verification."
+      ]
+    },
+    {
+      "symbol": "BANKINDIA",
+      "name": "Bank of India",
+      "sector": "Financial Services",
+      "score": 97,
+      "confidence": 55,
+      "risk": 66,
+      "why": "Mid-cap (outside Nifty 50), up 26.11% in the past month, top quartile of the universe.",
+      "cmp": 175.29,
+      "entry": 175.29,
+      "target": 175.29,
+      "upside_pct": 0.0,
+      "signal": "Emerging",
+      "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=BANKINDIA",
+      "stats": {
+        "ret_1m_pct": 26.11,
+        "ret_3m_pct": 20.89,
+        "dist_from_52w_high_pct": 0.0,
+        "volatility_ann_pct": 34.41
+      },
+      "category": "emerging_leaders",
+      "matched_categories": [
+        {
+          "category": "breakout_candidates",
+          "why": "Within 0.0% of its 52-week high, on 1.73x average volume."
+        },
+        {
+          "category": "emerging_leaders",
+          "why": "Mid-cap (outside Nifty 50), up 26.11% in the past month, top quartile of the universe."
+        }
+      ],
+      "bear_case": [
+        "Trading at or within 1% of its 52-week high -- limited room before a fresh high, more room to fall back if sentiment turns.",
+        "Lower-confidence category (technical pattern only, or thin fundamentals data) -- worth independent verification."
+      ]
+    },
+    {
+      "symbol": "MCX",
+      "name": "Multi Commodity Exchange of India Ltd.",
+      "sector": "Financial Services",
+      "score": 96,
+      "confidence": 70,
+      "risk": 91,
+      "why": "Up 28.45% over 3 months, trading above both its 50-day and 200-day averages.",
+      "cmp": 4072.0,
+      "entry": 4072.0,
+      "target": 4112.3,
+      "upside_pct": 0.99,
+      "signal": "Momentum",
+      "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=MCX",
+      "stats": {
+        "ret_1m_pct": 20.97,
+        "ret_3m_pct": 28.45,
+        "dist_from_52w_high_pct": -0.98,
+        "volatility_ann_pct": 40.64
+      },
+      "category": "momentum_leaders",
+      "matched_categories": [
+        {
+          "category": "momentum_leaders",
+          "why": "Up 28.45% over 3 months, trading above both its 50-day and 200-day averages."
+        },
+        {
+          "category": "emerging_leaders",
+          "why": "Mid-cap (outside Nifty 50), up 20.97% in the past month, top quartile of the universe."
+        },
+        {
+          "category": "earnings_winners",
+          "why": "Latest quarterly earnings growth of 130.2%."
+        }
+      ],
+      "bear_case": [
+        "Trading at or within 1% of its 52-week high -- limited room before a fresh high, more room to fall back if sentiment turns.",
+        "Annualised volatility of 40.64% is high -- expect larger swings in both directions, not just up."
       ]
     },
     {
       "symbol": "MEESHO",
       "name": "Meesho Ltd.",
       "sector": "Consumer Services",
-      "score": 94,
+      "score": 95,
       "confidence": 70,
       "risk": 100,
-      "why": "Up 26.98% over 3 months, trading above both its 50-day and 200-day averages.",
-      "cmp": 268.7,
-      "entry": 268.7,
+      "why": "Up 28.09% over 3 months, trading above both its 50-day and 200-day averages.",
+      "cmp": 268.65,
+      "entry": 268.65,
       "target": 268.7,
-      "upside_pct": 0.0,
+      "upside_pct": 0.02,
       "signal": "Momentum",
       "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=MEESHO",
       "stats": {
-        "ret_1m_pct": 19.66,
-        "ret_3m_pct": 26.98,
-        "dist_from_52w_high_pct": 0.0,
-        "volatility_ann_pct": 53.6
+        "ret_1m_pct": 15.04,
+        "ret_3m_pct": 28.09,
+        "dist_from_52w_high_pct": -0.02,
+        "volatility_ann_pct": 53.49
       },
       "category": "momentum_leaders",
       "matched_categories": [
         {
           "category": "momentum_leaders",
-          "why": "Up 26.98% over 3 months, trading above both its 50-day and 200-day averages."
-        },
-        {
-          "category": "emerging_leaders",
-          "why": "Mid-cap (outside Nifty 50), up 19.66% in the past month, top quartile of the universe."
+          "why": "Up 28.09% over 3 months, trading above both its 50-day and 200-day averages."
         }
       ],
       "bear_case": [
         "Trading at or within 1% of its 52-week high -- limited room before a fresh high, more room to fall back if sentiment turns.",
-        "Annualised volatility of 53.6% is high -- expect larger swings in both directions, not just up."
+        "Annualised volatility of 53.49% is high -- expect larger swings in both directions, not just up.",
+        "Matched only one rule -- a single-signal pick is weaker evidence than a stock confirmed by multiple angles."
+      ]
+    },
+    {
+      "symbol": "POLICYBZR",
+      "name": "PB Fintech Ltd.",
+      "sector": "Financial Services",
+      "score": 95,
+      "confidence": 55,
+      "risk": 97,
+      "why": "Mid-cap (outside Nifty 50), up 24.38% in the past month, top quartile of the universe.",
+      "cmp": 1209.0,
+      "entry": 1209.0,
+      "target": 1957.3,
+      "upside_pct": 61.89,
+      "signal": "Emerging",
+      "news_link": "https://www.nseindia.com/get-quotes/equity?symbol=POLICYBZR",
+      "stats": {
+        "ret_1m_pct": 24.38,
+        "ret_3m_pct": -35.35,
+        "dist_from_52w_high_pct": -38.23,
+        "volatility_ann_pct": 53.25
+      },
+      "category": "emerging_leaders",
+      "matched_categories": [
+        {
+          "category": "turnaround_stories",
+          "why": "Up 30.28% from its 6-month low, still 38.23% below its 52-week high."
+        },
+        {
+          "category": "emerging_leaders",
+          "why": "Mid-cap (outside Nifty 50), up 24.38% in the past month, top quartile of the universe."
+        },
+        {
+          "category": "earnings_winners",
+          "why": "Latest quarterly earnings growth of 42.7%."
+        }
+      ],
+      "bear_case": [
+        "Annualised volatility of 53.25% is high -- expect larger swings in both directions, not just up.",
+        "Lower-confidence category (technical pattern only, or thin fundamentals data) -- worth independent verification."
       ]
     }
   ],
   "performance": {
     "yesterday": [
       {
-        "symbol": "MAHABANK",
-        "name": "Bank of Maharashtra",
-        "sector": "Financial Services",
+        "symbol": "HCLTECH",
+        "name": "HCL Technologies Ltd.",
+        "sector": "Information Technology",
         "picked_on": "2026-12-04",
-        "entry": 97.67,
-        "target": 99.72,
-        "current_price": 99.99,
-        "pl_pct": 2.38,
-        "status": "Target Hit",
-        "category": "undervalued_quality"
-      },
-      {
-        "symbol": "PNB",
-        "name": "Punjab National Bank",
-        "sector": "Financial Services",
-        "picked_on": "2026-12-04",
-        "entry": 145.7,
-        "target": 155.33,
-        "current_price": 149.1,
-        "pl_pct": 2.33,
+        "entry": 1378.5,
+        "target": 1665.13,
+        "current_price": 1512.0,
+        "pl_pct": 9.68,
         "status": "Tracking",
-        "category": "momentum_leaders"
+        "category": "turnaround_stories"
       },
       {
         "symbol": "LAURUSLABS",
@@ -1407,7 +1418,31 @@
         "picked_on": "2026-12-04",
         "entry": 2553.0,
         "target": 2573.7,
-        "current_price": 2592.0,
+        "current_price": 2752.0,
+        "pl_pct": 7.79,
+        "status": "Target Hit",
+        "category": "momentum_leaders"
+      },
+      {
+        "symbol": "PNB",
+        "name": "Punjab National Bank",
+        "sector": "Financial Services",
+        "picked_on": "2026-12-04",
+        "entry": 145.7,
+        "target": 155.33,
+        "current_price": 151.8,
+        "pl_pct": 4.19,
+        "status": "Tracking",
+        "category": "momentum_leaders"
+      },
+      {
+        "symbol": "DIVISLAB",
+        "name": "Divi's Laboratories Ltd.",
+        "sector": "Healthcare",
+        "picked_on": "2026-12-04",
+        "entry": 12681.0,
+        "target": 12681.0,
+        "current_price": 12875.0,
         "pl_pct": 1.53,
         "status": "Target Hit",
         "category": "momentum_leaders"
@@ -1419,34 +1454,22 @@
         "picked_on": "2026-12-04",
         "entry": 264.8,
         "target": 264.8,
-        "current_price": 268.7,
-        "pl_pct": 1.47,
+        "current_price": 268.65,
+        "pl_pct": 1.45,
         "status": "Target Hit",
         "category": "momentum_leaders"
       },
       {
-        "symbol": "DIVISLAB",
-        "name": "Divi's Laboratories Ltd.",
-        "sector": "Healthcare",
-        "picked_on": "2026-12-04",
-        "entry": 12681.0,
-        "target": 12681.0,
-        "current_price": 12841.0,
-        "pl_pct": 1.26,
-        "status": "Target Hit",
-        "category": "momentum_leaders"
-      },
-      {
-        "symbol": "IDFCFIRSTB",
-        "name": "IDFC First Bank Ltd.",
+        "symbol": "MAHABANK",
+        "name": "Bank of Maharashtra",
         "sector": "Financial Services",
         "picked_on": "2026-12-04",
-        "entry": 85.43,
-        "target": 88.97,
-        "current_price": 86.5,
-        "pl_pct": 1.25,
+        "entry": 97.67,
+        "target": 99.72,
+        "current_price": 98.9,
+        "pl_pct": 1.26,
         "status": "Tracking",
-        "category": "earnings_winners"
+        "category": "undervalued_quality"
       },
       {
         "symbol": "POLICYBZR",
@@ -1455,22 +1478,10 @@
         "picked_on": "2026-12-04",
         "entry": 1205.0,
         "target": 1957.3,
-        "current_price": 1206.9,
-        "pl_pct": 0.16,
+        "current_price": 1209.0,
+        "pl_pct": 0.33,
         "status": "Tracking",
         "category": "emerging_leaders"
-      },
-      {
-        "symbol": "MOTILALOFS",
-        "name": "Motilal Oswal Financial Services Ltd.",
-        "sector": "Financial Services",
-        "picked_on": "2026-12-04",
-        "entry": 1248.0,
-        "target": 1248.0,
-        "current_price": 1240.7,
-        "pl_pct": -0.58,
-        "status": "Below Entry",
-        "category": "earnings_winners"
       },
       {
         "symbol": "KALYANKJIL",
@@ -1479,10 +1490,34 @@
         "picked_on": "2026-12-04",
         "entry": 690.0,
         "target": 710.95,
-        "current_price": 677.5,
-        "pl_pct": -1.81,
+        "current_price": 689.0,
+        "pl_pct": -0.14,
         "status": "Below Entry",
         "category": "breakout_candidates"
+      },
+      {
+        "symbol": "IDFCFIRSTB",
+        "name": "IDFC First Bank Ltd.",
+        "sector": "Financial Services",
+        "picked_on": "2026-12-04",
+        "entry": 85.43,
+        "target": 88.97,
+        "current_price": 83.98,
+        "pl_pct": -1.7,
+        "status": "Below Entry",
+        "category": "earnings_winners"
+      },
+      {
+        "symbol": "MOTILALOFS",
+        "name": "Motilal Oswal Financial Services Ltd.",
+        "sector": "Financial Services",
+        "picked_on": "2026-12-04",
+        "entry": 1248.0,
+        "target": 1248.0,
+        "current_price": 1223.9,
+        "pl_pct": -1.93,
+        "status": "Below Entry",
+        "category": "earnings_winners"
       }
     ],
     "7_day": [
@@ -1493,32 +1528,8 @@
         "picked_on": "2026-12-01",
         "entry": 11560.0,
         "target": 11716.5,
-        "current_price": 12841.0,
-        "pl_pct": 11.08,
-        "status": "Target Hit",
-        "category": "momentum_leaders"
-      },
-      {
-        "symbol": "MCX",
-        "name": "Multi Commodity Exchange of India Ltd.",
-        "sector": "Financial Services",
-        "picked_on": "2026-12-01",
-        "entry": 3900.0,
-        "target": 3900.0,
-        "current_price": 4112.3,
-        "pl_pct": 5.44,
-        "status": "Target Hit",
-        "category": "earnings_winners"
-      },
-      {
-        "symbol": "MEESHO",
-        "name": "Meesho Ltd.",
-        "sector": "Consumer Services",
-        "picked_on": "2026-12-01",
-        "entry": 258.44,
-        "target": 259.92,
-        "current_price": 268.7,
-        "pl_pct": 3.97,
+        "current_price": 12875.0,
+        "pl_pct": 11.38,
         "status": "Target Hit",
         "category": "momentum_leaders"
       },
@@ -1529,8 +1540,8 @@
         "picked_on": "2026-12-01",
         "entry": 2504.4,
         "target": 2505.0,
-        "current_price": 2592.0,
-        "pl_pct": 3.5,
+        "current_price": 2752.0,
+        "pl_pct": 9.89,
         "status": "Target Hit",
         "category": "momentum_leaders"
       },
@@ -1541,10 +1552,34 @@
         "picked_on": "2026-12-01",
         "entry": 659.5,
         "target": 710.9,
-        "current_price": 677.5,
-        "pl_pct": 2.73,
+        "current_price": 689.0,
+        "pl_pct": 4.47,
         "status": "Tracking",
         "category": "emerging_leaders"
+      },
+      {
+        "symbol": "MCX",
+        "name": "Multi Commodity Exchange of India Ltd.",
+        "sector": "Financial Services",
+        "picked_on": "2026-12-01",
+        "entry": 3900.0,
+        "target": 3900.0,
+        "current_price": 4072.0,
+        "pl_pct": 4.41,
+        "status": "Target Hit",
+        "category": "earnings_winners"
+      },
+      {
+        "symbol": "MEESHO",
+        "name": "Meesho Ltd.",
+        "sector": "Consumer Services",
+        "picked_on": "2026-12-01",
+        "entry": 258.44,
+        "target": 259.92,
+        "current_price": 268.65,
+        "pl_pct": 3.95,
+        "status": "Target Hit",
+        "category": "momentum_leaders"
       },
       {
         "symbol": "PNB",
@@ -1553,46 +1588,10 @@
         "picked_on": "2026-12-01",
         "entry": 146.5,
         "target": 155.33,
-        "current_price": 149.1,
-        "pl_pct": 1.77,
+        "current_price": 151.8,
+        "pl_pct": 3.62,
         "status": "Tracking",
         "category": "undervalued_quality"
-      },
-      {
-        "symbol": "MOTILALOFS",
-        "name": "Motilal Oswal Financial Services Ltd.",
-        "sector": "Financial Services",
-        "picked_on": "2026-12-01",
-        "entry": 1222.15,
-        "target": 1240.25,
-        "current_price": 1240.7,
-        "pl_pct": 1.52,
-        "status": "Target Hit",
-        "category": "earnings_winners"
-      },
-      {
-        "symbol": "PRESTIGE",
-        "name": "Prestige Estates Projects Ltd.",
-        "sector": "Realty",
-        "picked_on": "2026-12-01",
-        "entry": 1796.7,
-        "target": 1832.1,
-        "current_price": 1810.0,
-        "pl_pct": 0.74,
-        "status": "Tracking",
-        "category": "emerging_leaders"
-      },
-      {
-        "symbol": "LGEINDIA",
-        "name": "LG Electronics India Ltd.",
-        "sector": "Consumer Durables",
-        "picked_on": "2026-12-01",
-        "entry": 1770.9,
-        "target": 1818.4,
-        "current_price": 1755.8,
-        "pl_pct": -0.85,
-        "status": "Below Entry",
-        "category": "breakout_candidates"
       },
       {
         "symbol": "TCS",
@@ -1601,10 +1600,46 @@
         "picked_on": "2026-12-01",
         "entry": 2572.5,
         "target": 3187.34,
-        "current_price": 2546.0,
-        "pl_pct": -1.03,
-        "status": "Below Entry",
+        "current_price": 2664.6,
+        "pl_pct": 3.58,
+        "status": "Tracking",
         "category": "turnaround_stories"
+      },
+      {
+        "symbol": "MOTILALOFS",
+        "name": "Motilal Oswal Financial Services Ltd.",
+        "sector": "Financial Services",
+        "picked_on": "2026-12-01",
+        "entry": 1222.15,
+        "target": 1240.25,
+        "current_price": 1223.9,
+        "pl_pct": 0.14,
+        "status": "Tracking",
+        "category": "earnings_winners"
+      },
+      {
+        "symbol": "LGEINDIA",
+        "name": "LG Electronics India Ltd.",
+        "sector": "Consumer Durables",
+        "picked_on": "2026-12-01",
+        "entry": 1770.9,
+        "target": 1818.4,
+        "current_price": 1733.2,
+        "pl_pct": -2.13,
+        "status": "Below Entry",
+        "category": "breakout_candidates"
+      },
+      {
+        "symbol": "PRESTIGE",
+        "name": "Prestige Estates Projects Ltd.",
+        "sector": "Realty",
+        "picked_on": "2026-12-01",
+        "entry": 1796.7,
+        "target": 1832.1,
+        "current_price": 1752.8,
+        "pl_pct": -2.44,
+        "status": "Below Entry",
+        "category": "emerging_leaders"
       }
     ],
     "30_day": [
@@ -1615,8 +1650,20 @@
         "picked_on": "2026-11-06",
         "entry": 3366.0,
         "target": 3490.1,
-        "current_price": 4112.3,
-        "pl_pct": 22.17,
+        "current_price": 4072.0,
+        "pl_pct": 20.97,
+        "status": "Target Hit",
+        "category": "momentum_leaders"
+      },
+      {
+        "symbol": "LAURUSLABS",
+        "name": "Laurus Labs Ltd.",
+        "sector": "Healthcare",
+        "picked_on": "2026-11-06",
+        "entry": 2345.0,
+        "target": 2404.47,
+        "current_price": 2752.0,
+        "pl_pct": 17.36,
         "status": "Target Hit",
         "category": "momentum_leaders"
       },
@@ -1627,8 +1674,8 @@
         "picked_on": "2026-11-06",
         "entry": 233.53,
         "target": 240.67,
-        "current_price": 268.7,
-        "pl_pct": 15.06,
+        "current_price": 268.65,
+        "pl_pct": 15.04,
         "status": "Target Hit",
         "category": "momentum_leaders"
       },
@@ -1639,34 +1686,10 @@
         "picked_on": "2026-11-06",
         "entry": 1095.0,
         "target": 1095.0,
-        "current_price": 1240.7,
-        "pl_pct": 13.31,
+        "current_price": 1223.9,
+        "pl_pct": 11.77,
         "status": "Target Hit",
         "category": "earnings_winners"
-      },
-      {
-        "symbol": "LAURUSLABS",
-        "name": "Laurus Labs Ltd.",
-        "sector": "Healthcare",
-        "picked_on": "2026-11-06",
-        "entry": 2345.0,
-        "target": 2404.47,
-        "current_price": 2592.0,
-        "pl_pct": 10.53,
-        "status": "Target Hit",
-        "category": "momentum_leaders"
-      },
-      {
-        "symbol": "INDHOTEL",
-        "name": "Indian Hotels Co. Ltd.",
-        "sector": "Consumer Services",
-        "picked_on": "2026-11-06",
-        "entry": 875.0,
-        "target": 875.0,
-        "current_price": 905.85,
-        "pl_pct": 3.53,
-        "status": "Target Hit",
-        "category": "breakout_candidates"
       },
       {
         "symbol": "BOSCHLTD",
@@ -1675,9 +1698,33 @@
         "picked_on": "2026-11-06",
         "entry": 52475.0,
         "target": 52475.0,
-        "current_price": 53995.0,
-        "pl_pct": 2.9,
+        "current_price": 56300.0,
+        "pl_pct": 7.29,
         "status": "Target Hit",
+        "category": "emerging_leaders"
+      },
+      {
+        "symbol": "INDHOTEL",
+        "name": "Indian Hotels Co. Ltd.",
+        "sector": "Consumer Services",
+        "picked_on": "2026-11-06",
+        "entry": 875.0,
+        "target": 875.0,
+        "current_price": 906.9,
+        "pl_pct": 3.65,
+        "status": "Target Hit",
+        "category": "breakout_candidates"
+      },
+      {
+        "symbol": "WIPRO",
+        "name": "Wipro Ltd.",
+        "sector": "Information Technology",
+        "picked_on": "2026-11-06",
+        "entry": 198.4,
+        "target": 262.81,
+        "current_price": 200.9,
+        "pl_pct": 1.26,
+        "status": "Tracking",
         "category": "emerging_leaders"
       },
       {
@@ -1687,8 +1734,8 @@
         "picked_on": "2026-11-06",
         "entry": 718.35,
         "target": 718.35,
-        "current_price": 720.0,
-        "pl_pct": 0.23,
+        "current_price": 719.6,
+        "pl_pct": 0.17,
         "status": "Target Hit",
         "category": "momentum_leaders"
       },
@@ -1699,22 +1746,10 @@
         "picked_on": "2026-11-06",
         "entry": 15613.0,
         "target": 18945.0,
-        "current_price": 15567.0,
-        "pl_pct": -0.29,
+        "current_price": 15424.0,
+        "pl_pct": -1.21,
         "status": "Below Entry",
         "category": "turnaround_stories"
-      },
-      {
-        "symbol": "WIPRO",
-        "name": "Wipro Ltd.",
-        "sector": "Information Technology",
-        "picked_on": "2026-11-06",
-        "entry": 198.4,
-        "target": 262.81,
-        "current_price": 195.49,
-        "pl_pct": -1.47,
-        "status": "Below Entry",
-        "category": "emerging_leaders"
       },
       {
         "symbol": "PAYTM",
@@ -1723,8 +1758,8 @@
         "picked_on": "2026-11-06",
         "entry": 1781.6,
         "target": 1849.9,
-        "current_price": 1745.0,
-        "pl_pct": -2.05,
+        "current_price": 1735.0,
+        "pl_pct": -2.62,
         "status": "Below Entry",
         "category": "earnings_winners"
       }
