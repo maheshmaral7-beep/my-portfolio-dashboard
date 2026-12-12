@@ -1,90 +1,5 @@
 [
   {
-    "date": "2026-10-13",
-    "picks": [
-      {
-        "symbol": "APARINDS",
-        "name": "Apar Industries Ltd.",
-        "sector": "Capital Goods",
-        "entry": 18100.0,
-        "target": 18945.0,
-        "category": "momentum_leaders"
-      },
-      {
-        "symbol": "LICHSGFIN",
-        "name": "LIC Housing Finance Ltd.",
-        "sector": "Financial Services",
-        "entry": 568.0,
-        "target": 581.77,
-        "category": "breakout_candidates"
-      },
-      {
-        "symbol": "OFSS",
-        "name": "Oracle Financial Services Software Ltd.",
-        "sector": "Information Technology",
-        "entry": 10360.0,
-        "target": 12540.0,
-        "category": "turnaround_stories"
-      },
-      {
-        "symbol": "ICICIGI",
-        "name": "ICICI Lombard General Insurance Company Ltd.",
-        "sector": "Financial Services",
-        "entry": 1674.0,
-        "target": 2035.17,
-        "category": "emerging_leaders"
-      },
-      {
-        "symbol": "PNB",
-        "name": "Punjab National Bank",
-        "sector": "Financial Services",
-        "entry": 116.0,
-        "target": 128.62,
-        "category": "undervalued_quality"
-      },
-      {
-        "symbol": "LENSKART",
-        "name": "Lenskart Solutions Ltd.",
-        "sector": "Consumer Services",
-        "entry": 648.3,
-        "target": 707.2,
-        "category": "earnings_winners"
-      },
-      {
-        "symbol": "MANKIND",
-        "name": "Mankind Pharma Ltd.",
-        "sector": "Healthcare",
-        "entry": 2400.0,
-        "target": 2617.9,
-        "category": "emerging_leaders"
-      },
-      {
-        "symbol": "LAURUSLABS",
-        "name": "Laurus Labs Ltd.",
-        "sector": "Healthcare",
-        "entry": 2069.2,
-        "target": 2069.2,
-        "category": "momentum_leaders"
-      },
-      {
-        "symbol": "ETERNAL",
-        "name": "Eternal Ltd.",
-        "sector": "Consumer Services",
-        "entry": 323.0,
-        "target": 354.35,
-        "category": "earnings_winners"
-      },
-      {
-        "symbol": "DIVISLAB",
-        "name": "Divi's Laboratories Ltd.",
-        "sector": "Healthcare",
-        "entry": 9426.0,
-        "target": 9624.0,
-        "category": "momentum_leaders"
-      }
-    ]
-  },
-  {
     "date": "2026-10-14",
     "picks": [
       {
@@ -3481,6 +3396,91 @@
         "entry": 4017.4,
         "target": 4146.9,
         "category": "earnings_winners"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "picks": [
+      {
+        "symbol": "LAURUSLABS",
+        "name": "Laurus Labs Ltd.",
+        "sector": "Healthcare",
+        "entry": 2740.0,
+        "target": 2752.0,
+        "category": "momentum_leaders"
+      },
+      {
+        "symbol": "BANKINDIA",
+        "name": "Bank of India",
+        "sector": "Financial Services",
+        "entry": 178.45,
+        "target": 181.57,
+        "category": "breakout_candidates"
+      },
+      {
+        "symbol": "MAHABANK",
+        "name": "Bank of Maharashtra",
+        "sector": "Financial Services",
+        "entry": 105.44,
+        "target": 105.7,
+        "category": "undervalued_quality"
+      },
+      {
+        "symbol": "TCS",
+        "name": "Tata Consultancy Services Ltd.",
+        "sector": "Information Technology",
+        "entry": 2670.1,
+        "target": 3187.34,
+        "category": "turnaround_stories"
+      },
+      {
+        "symbol": "POLICYBZR",
+        "name": "PB Fintech Ltd.",
+        "sector": "Financial Services",
+        "entry": 1226.5,
+        "target": 1948.1,
+        "category": "emerging_leaders"
+      },
+      {
+        "symbol": "MOTILALOFS",
+        "name": "Motilal Oswal Financial Services Ltd.",
+        "sector": "Financial Services",
+        "entry": 1283.0,
+        "target": 1283.0,
+        "category": "earnings_winners"
+      },
+      {
+        "symbol": "DIVISLAB",
+        "name": "Divi's Laboratories Ltd.",
+        "sector": "Healthcare",
+        "entry": 12733.0,
+        "target": 12875.0,
+        "category": "momentum_leaders"
+      },
+      {
+        "symbol": "PNB",
+        "name": "Punjab National Bank",
+        "sector": "Financial Services",
+        "entry": 151.18,
+        "target": 155.33,
+        "category": "momentum_leaders"
+      },
+      {
+        "symbol": "MCX",
+        "name": "Multi Commodity Exchange of India Ltd.",
+        "sector": "Financial Services",
+        "entry": 4100.0,
+        "target": 4146.9,
+        "category": "earnings_winners"
+      },
+      {
+        "symbol": "ETERNAL",
+        "name": "Eternal Ltd.",
+        "sector": "Consumer Services",
+        "entry": 406.65,
+        "target": 406.65,
+        "category": "momentum_leaders"
       }
     ]
   }
