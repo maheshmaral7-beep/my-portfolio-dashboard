@@ -1,90 +1,5 @@
 [
   {
-    "date": "2026-10-21",
-    "picks": [
-      {
-        "symbol": "COFORGE",
-        "name": "Coforge Ltd.",
-        "sector": "Information Technology",
-        "entry": 1951.0,
-        "target": 2014.6,
-        "category": "momentum_leaders"
-      },
-      {
-        "symbol": "INDHOTEL",
-        "name": "Indian Hotels Co. Ltd.",
-        "sector": "Consumer Services",
-        "entry": 753.0,
-        "target": 772.1,
-        "category": "breakout_candidates"
-      },
-      {
-        "symbol": "OFSS",
-        "name": "Oracle Financial Services Software Ltd.",
-        "sector": "Information Technology",
-        "entry": 10263.0,
-        "target": 12540.0,
-        "category": "turnaround_stories"
-      },
-      {
-        "symbol": "WIPRO",
-        "name": "Wipro Ltd.",
-        "sector": "Information Technology",
-        "entry": 189.17,
-        "target": 262.81,
-        "category": "emerging_leaders"
-      },
-      {
-        "symbol": "INFY",
-        "name": "Infosys Ltd.",
-        "sector": "Information Technology",
-        "entry": 1168.0,
-        "target": 1654.01,
-        "category": "undervalued_quality"
-      },
-      {
-        "symbol": "LENSKART",
-        "name": "Lenskart Solutions Ltd.",
-        "sector": "Consumer Services",
-        "entry": 631.35,
-        "target": 707.2,
-        "category": "earnings_winners"
-      },
-      {
-        "symbol": "MPHASIS",
-        "name": "MphasiS Ltd.",
-        "sector": "Information Technology",
-        "entry": 2575.0,
-        "target": 2876.48,
-        "category": "emerging_leaders"
-      },
-      {
-        "symbol": "ETERNAL",
-        "name": "Eternal Ltd.",
-        "sector": "Consumer Services",
-        "entry": 312.35,
-        "target": 342.65,
-        "category": "earnings_winners"
-      },
-      {
-        "symbol": "ICICIGI",
-        "name": "ICICI Lombard General Insurance Company Ltd.",
-        "sector": "Financial Services",
-        "entry": 1640.0,
-        "target": 2035.17,
-        "category": "emerging_leaders"
-      },
-      {
-        "symbol": "LAURUSLABS",
-        "name": "Laurus Labs Ltd.",
-        "sector": "Healthcare",
-        "entry": 2012.5,
-        "target": 2069.2,
-        "category": "momentum_leaders"
-      }
-    ]
-  },
-  {
     "date": "2026-10-22",
     "picks": [
       {
@@ -3479,6 +3394,91 @@
         "name": "Multi Commodity Exchange of India Ltd.",
         "sector": "Financial Services",
         "entry": 4140.5,
+        "target": 4146.9,
+        "category": "earnings_winners"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "picks": [
+      {
+        "symbol": "LAURUSLABS",
+        "name": "Laurus Labs Ltd.",
+        "sector": "Healthcare",
+        "entry": 2690.6,
+        "target": 2826.5,
+        "category": "momentum_leaders"
+      },
+      {
+        "symbol": "GLENMARK",
+        "name": "Glenmark Pharmaceuticals Ltd.",
+        "sector": "Healthcare",
+        "entry": 3290.0,
+        "target": 3291.0,
+        "category": "emerging_leaders"
+      },
+      {
+        "symbol": "MOTILALOFS",
+        "name": "Motilal Oswal Financial Services Ltd.",
+        "sector": "Financial Services",
+        "entry": 1309.0,
+        "target": 1316.7,
+        "category": "earnings_winners"
+      },
+      {
+        "symbol": "COFORGE",
+        "name": "Coforge Ltd.",
+        "sector": "Information Technology",
+        "entry": 2309.0,
+        "target": 2330.0,
+        "category": "breakout_candidates"
+      },
+      {
+        "symbol": "PAYTM",
+        "name": "One 97 Communications Ltd.",
+        "sector": "Financial Services",
+        "entry": 1643.0,
+        "target": 1939.9,
+        "category": "turnaround_stories"
+      },
+      {
+        "symbol": "TCS",
+        "name": "Tata Consultancy Services Ltd.",
+        "sector": "Information Technology",
+        "entry": 2513.7,
+        "target": 3187.34,
+        "category": "undervalued_quality"
+      },
+      {
+        "symbol": "DIVISLAB",
+        "name": "Divi's Laboratories Ltd.",
+        "sector": "Healthcare",
+        "entry": 12600.0,
+        "target": 12920.0,
+        "category": "momentum_leaders"
+      },
+      {
+        "symbol": "POLICYBZR",
+        "name": "PB Fintech Ltd.",
+        "sector": "Financial Services",
+        "entry": 1243.5,
+        "target": 1916.3,
+        "category": "emerging_leaders"
+      },
+      {
+        "symbol": "BSE",
+        "name": "BSE Ltd.",
+        "sector": "Financial Services",
+        "entry": 4288.0,
+        "target": 4391.73,
+        "category": "momentum_leaders"
+      },
+      {
+        "symbol": "MCX",
+        "name": "Multi Commodity Exchange of India Ltd.",
+        "sector": "Financial Services",
+        "entry": 4054.2,
         "target": 4146.9,
         "category": "earnings_winners"
       }
