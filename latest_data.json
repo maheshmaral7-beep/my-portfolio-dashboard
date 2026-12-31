@@ -1,73 +1,94 @@
 {
-  "fetched_at": "2026-12-31T08:01:19.760956+00:00",
+  "fetched_at": "2026-12-31T16:16:26.163821+00:00",
   "market_prices": {
     "Nifty 50": {
-      "price": 25181.5,
-      "as_of": "2026-12-31 13:31:00+05:30"
+      "price": 25258.85,
+      "as_of": "2026-12-31 15:29:00+05:30"
     },
     "Sensex": {
-      "price": 82004.86,
-      "as_of": "2026-12-31 13:16:00+05:30"
+      "price": 82115.31,
+      "as_of": "2026-12-31 15:29:00+05:30"
     },
     "Bank Nifty": {
-      "price": 62680.25,
-      "as_of": "2026-12-31 13:31:00+05:30"
+      "price": 62836.6,
+      "as_of": "2026-12-31 15:29:00+05:30"
     }
   },
   "news": {
     "Economic Times": [
       {
-        "title": "Meta stock outlook: What should investors watch next?",
-        "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/meta-stock-outlook-what-should-investors-watch-next/slideshow/137190917.cms",
-        "published": "Thu, 31 Dec 2026 11:22:38 +0530"
+        "title": "Dollar may wrong-foot bears again in 2027, say investors",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/dollar-may-wrong-foot-bears-again-in-2027-say-investors/articleshow/137204266.cms",
+        "published": "Thu, 31 Dec 2026 20:37:10 +0530"
       },
       {
-        "title": "India bonds buckle on last day of worst year in four",
-        "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-buckle-on-last-day-of-worst-year-in-four/articleshow/137189462.cms",
-        "published": "Thu, 31 Dec 2026 11:14:38 +0530"
+        "title": "Adani Power and Adani Enterprises among 5 Adani group stocks that surge upto 27% in 2026. Do you hold any of these shares?",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/adani-power-and-adani-enterprises-among-5-adani-group-stocks-that-surge-upto-27-in-2026-do-you-hold-any-of-these-shares/slideshow/137202640.cms",
+        "published": "Thu, 31 Dec 2026 18:52:16 +0530"
       },
       {
-        "title": "Top FMCG stocks to buy for 2027: ITC, HUL, Godrej Consumer among analysts' picks",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/top-fmcg-stocks-to-buy-for-2027-itc-hul-godrej-consumer-among-analysts-picks/slideshow/137189770.cms",
-        "published": "Thu, 31 Dec 2026 11:13:48 +0530"
+        "title": "Indian bonds suffer worst year since 2022 on oil shock, rate hikes",
+        "link": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-suffer-worst-year-since-2022-on-oil-shock-rate-hikes/articleshow/137201377.cms",
+        "published": "Thu, 31 Dec 2026 18:38:02 +0530"
       },
       {
-        "title": "Will auto stocks accelerate in 2027 after a muted 2026? Here are Jefferies' top picks",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/will-auto-stocks-accelerate-in-2027-after-a-muted-2026-here-are-jefferies-top-picks/slideshow/137189048.cms",
-        "published": "Thu, 31 Dec 2026 10:51:44 +0530"
+        "title": "US Stock Market live: US markets trade lower as oil surge and rising Treasury yields weigh on Wall Street",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-wall-street-nvidia-ai-stocks-semiconductor-stocks-copper-stocks-oil-prices-brent-crude-fed-rate-hikes-interest-rates-treasury-yields-us-iran-tensions-stock-market-today-31st-december-2026/liveblog/137201510.cms",
+        "published": "Thu, 31 Dec 2026 18:33:46 +0530"
       },
       {
-        "title": "From Liquidity to Leverage: How 2026 changed the risk-return equation for Indian bonds",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/from-liquidity-to-leverage-how-2026-changed-the-risk-return-equation-for-indian-bonds/articleshow/137188740.cms",
-        "published": "Thu, 31 Dec 2026 10:43:06 +0530"
+        "title": "Smallcap mutual funds rule 2026 return charts. Check top 5 performers",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/smallcap-mutual-funds-rule-2026-return-charts-check-top-5-performers/slideshow/137201362.cms",
+        "published": "Thu, 31 Dec 2026 18:28:34 +0530"
       }
     ],
-    "Moneycontrol": [],
+    "Moneycontrol": [
+      {
+        "title": "Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher",
+        "link": "https://www.moneycontrol.com/news/local-markets/taking-stock-market-fails-to-holdto-day39s-gains-ends-marginally-higher_17531871.html",
+        "published": "Tue, 23 Apr 2024 15:46:31 +0530"
+      },
+      {
+        "title": "Sensex, Nifty gain for third day in a row; easing volatility to support bull trend",
+        "link": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-gain-for-third-daya-row-easing-volatility-to-support-bull-trend_17531821.html",
+        "published": "Tue, 23 Apr 2024 14:51:26 +0530"
+      },
+      {
+        "title": "Mid-day Mood | Cooling volatility sparks market rally, India VIX sees steepest fall in 4 years",
+        "link": "https://www.moneycontrol.com/news/local-markets/mid-day-mood-|-cooling-volatility-sparks-market-rally-india-vix-sees-steepest-fall4-years_17531481.html",
+        "published": "Tue, 23 Apr 2024 12:23:21 +0530"
+      },
+      {
+        "title": "Sensex, Nifty extend gains to 3rd day, Q4 results to guide stock-specific action",
+        "link": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-extend-gains-to-3rd-day-q4-results-to-guide-stock-specific-action_17530901.html",
+        "published": "Tue, 23 Apr 2024 09:45:50 +0530"
+      }
+    ],
     "Livemint": [
       {
-        "title": "Jeena Sikho Lifecare shares rally 18% after recent crash, biggest 1-day surge since June. What triggered the turnaround?",
-        "link": "https://www.livemint.com/market/stock-market-news/jeena-sikho-lifecare-shares-rally-18-after-recent-crash-biggest-1-day-surge-since-june-what-triggered-the-turnaround-11798701615958.html",
-        "published": "Thu, 31 Dec 2026 13:07:28 +0530"
+        "title": "From defensive play to wealth creators: How pharma stocks stole the show in India's equity market in 2026",
+        "link": "https://www.livemint.com/market/stock-market-news/from-defensive-play-to-wealth-creators-how-pharma-stocks-stole-the-show-in-indias-equity-market-in-2026-11798727565059.html",
+        "published": "Thu, 31 Dec 2026 20:25:00 +0530"
       },
       {
-        "title": "Small-cap stock falls 7% today after 23% fall in 2026; nears 52-week low | Brokerages remain bullish | Target, SL",
-        "link": "https://www.livemint.com/market/stock-market-news/smallcap-stock-motherson-sumi-wiring-falls-7-today-after-23-fall-in-2026-brokerages-remain-bullish-11798701022040.html",
-        "published": "Thu, 31 Dec 2026 13:06:11 +0530"
+        "title": "Crypto hacks got 80% smaller in 2026 \u2014 but Binance heist pushed losses to a record $9 billion",
+        "link": "https://www.livemint.com/market/cryptocurrency/crypto-hacks-got-80-per-cent-smaller-in-2026-but-binance-heist-pushed-losses-to-a-record-9-billion-11798723931833.html",
+        "published": "Thu, 31 Dec 2026 19:31:45 +0530"
       },
       {
-        "title": "Polycab India vs KEI Industries vs Havells India vs RR Kabel vs Finolex Cables: Best cable stocks to buy? Target, SL",
-        "link": "https://www.livemint.com/market/stock-market-news/polycab-india-vs-kei-industries-vs-havells-india-vs-rr-kabel-vs-finolex-cables-best-cable-stocks-to-buy-target-sl-11798699100523.html",
-        "published": "Thu, 31 Dec 2026 13:01:45 +0530"
+        "title": "IKIO Technologies shares rally nearly 11% on heavy volumes: What's driving the LED lighting stock?",
+        "link": "https://www.livemint.com/market/stock-market-news/ikio-technologies-shares-rally-nearly-11-on-heavy-volumes-whats-driving-the-led-lighting-stock-11798718315606.html",
+        "published": "Thu, 31 Dec 2026 18:30:00 +0530"
       },
       {
-        "title": "Gold, silver price today: Why precious metals are rising? Check 24 carat gold rate in Delhi, Mumbai, Chennai, Kolkata",
-        "link": "https://www.livemint.com/market/commodities/gold-silver-price-today-why-precious-metals-are-rising-check-24-carat-gold-rate-in-delhi-mumbai-chennai-kolkata-11798699496825.html",
-        "published": "Thu, 31 Dec 2026 12:53:23 +0530"
+        "title": "Gold price outlook 2027: Is a recovery possible amid hawkish US Fed signals, or should investors brace for more losses?",
+        "link": "https://www.livemint.com/market/commodities/gold-price-outlook-2027-is-a-recovery-possible-amid-hawkish-us-fed-signals-or-should-investors-brace-for-more-losses-11798719138082.html",
+        "published": "Thu, 31 Dec 2026 18:25:28 +0530"
       },
       {
-        "title": "Is US stock market open on New Year's Eve, New Year's Day? What Indian &amp; global investors should know | Holiday details",
-        "link": "https://www.livemint.com/market/stock-market-news/is-us-stock-market-open-on-new-years-eve-new-years-day-what-indian-global-investors-should-know-holiday-deta-11798700033244.html",
-        "published": "Thu, 31 Dec 2026 12:30:55 +0530"
+        "title": "Gold, silver price outlook 2027: Precious metals eye $4,500 as weaker dollar and Fed policy offer support",
+        "link": "https://www.livemint.com/market/commodities/gold-silver-price-outlook-2027-precious-metals-eye-4-500-as-weaker-dollar-and-fed-policy-offer-support-11798717974425.html",
+        "published": "Thu, 31 Dec 2026 18:19:40 +0530"
       }
     ]
   },
