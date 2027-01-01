@@ -1,90 +1,5 @@
 [
   {
-    "date": "2026-11-02",
-    "picks": [
-      {
-        "symbol": "LAURUSLABS",
-        "name": "Laurus Labs Ltd.",
-        "sector": "Healthcare",
-        "entry": 2405.5,
-        "target": 2405.5,
-        "category": "momentum_leaders"
-      },
-      {
-        "symbol": "INDHOTEL",
-        "name": "Indian Hotels Co. Ltd.",
-        "sector": "Consumer Services",
-        "entry": 811.65,
-        "target": 812.85,
-        "category": "breakout_candidates"
-      },
-      {
-        "symbol": "KALYANKJIL",
-        "name": "Kalyan Jewellers India Ltd.",
-        "sector": "Consumer Durables",
-        "entry": 498.0,
-        "target": 632.02,
-        "category": "turnaround_stories"
-      },
-      {
-        "symbol": "WIPRO",
-        "name": "Wipro Ltd.",
-        "sector": "Information Technology",
-        "entry": 198.31,
-        "target": 262.81,
-        "category": "emerging_leaders"
-      },
-      {
-        "symbol": "INFY",
-        "name": "Infosys Ltd.",
-        "sector": "Information Technology",
-        "entry": 1185.0,
-        "target": 1654.01,
-        "category": "undervalued_quality"
-      },
-      {
-        "symbol": "PAYTM",
-        "name": "One 97 Communications Ltd.",
-        "sector": "Financial Services",
-        "entry": 1634.3,
-        "target": 1849.9,
-        "category": "earnings_winners"
-      },
-      {
-        "symbol": "MEESHO",
-        "name": "Meesho Ltd.",
-        "sector": "Consumer Services",
-        "entry": 223.01,
-        "target": 240.67,
-        "category": "momentum_leaders"
-      },
-      {
-        "symbol": "LENSKART",
-        "name": "Lenskart Solutions Ltd.",
-        "sector": "Consumer Services",
-        "entry": 678.2,
-        "target": 707.2,
-        "category": "earnings_winners"
-      },
-      {
-        "symbol": "MPHASIS",
-        "name": "MphasiS Ltd.",
-        "sector": "Information Technology",
-        "entry": 2525.6,
-        "target": 2876.48,
-        "category": "emerging_leaders"
-      },
-      {
-        "symbol": "DIVISLAB",
-        "name": "Divi's Laboratories Ltd.",
-        "sector": "Healthcare",
-        "entry": 9780.0,
-        "target": 9780.0,
-        "category": "momentum_leaders"
-      }
-    ]
-  },
-  {
     "date": "2026-11-03",
     "picks": [
       {
@@ -3480,6 +3395,91 @@
         "sector": "Healthcare",
         "entry": 2631.3,
         "target": 2916.0,
+        "category": "momentum_leaders"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "picks": [
+      {
+        "symbol": "DIVISLAB",
+        "name": "Divi's Laboratories Ltd.",
+        "sector": "Healthcare",
+        "entry": 13080.0,
+        "target": 13290.0,
+        "category": "momentum_leaders"
+      },
+      {
+        "symbol": "MOTILALOFS",
+        "name": "Motilal Oswal Financial Services Ltd.",
+        "sector": "Financial Services",
+        "entry": 1352.0,
+        "target": 1352.0,
+        "category": "earnings_winners"
+      },
+      {
+        "symbol": "YESBANK",
+        "name": "Yes Bank Ltd.",
+        "sector": "Financial Services",
+        "entry": 21.02,
+        "target": 25.48,
+        "category": "turnaround_stories"
+      },
+      {
+        "symbol": "IOC",
+        "name": "Indian Oil Corporation Ltd.",
+        "sector": "Oil Gas & Consumable Fuels",
+        "entry": 147.3,
+        "target": 179.76,
+        "category": "undervalued_quality"
+      },
+      {
+        "symbol": "GLENMARK",
+        "name": "Glenmark Pharmaceuticals Ltd.",
+        "sector": "Healthcare",
+        "entry": 3361.3,
+        "target": 3412.5,
+        "category": "momentum_leaders"
+      },
+      {
+        "symbol": "LAURUSLABS",
+        "name": "Laurus Labs Ltd.",
+        "sector": "Healthcare",
+        "entry": 2687.0,
+        "target": 2916.0,
+        "category": "momentum_leaders"
+      },
+      {
+        "symbol": "BIOCON",
+        "name": "Biocon Ltd.",
+        "sector": "Healthcare",
+        "entry": 431.1,
+        "target": 448.4,
+        "category": "emerging_leaders"
+      },
+      {
+        "symbol": "NYKAA",
+        "name": "FSN E-Commerce Ventures Ltd.",
+        "sector": "Consumer Services",
+        "entry": 385.6,
+        "target": 385.6,
+        "category": "earnings_winners"
+      },
+      {
+        "symbol": "GROWW",
+        "name": "Billionbrains Garage Ventures Ltd.",
+        "sector": "Financial Services",
+        "entry": 249.0,
+        "target": 253.88,
+        "category": "momentum_leaders"
+      },
+      {
+        "symbol": "COFORGE",
+        "name": "Coforge Ltd.",
+        "sector": "Information Technology",
+        "entry": 2290.0,
+        "target": 2330.0,
         "category": "momentum_leaders"
       }
     ]
